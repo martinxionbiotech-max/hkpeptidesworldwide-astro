@@ -58,3 +58,8 @@ You can also reach us via:
 - **Response Time**: Typically within a few hours
 
 [Browse Products →](/products/)
+
+
+## What happens next
+
+Send the product name, quantity and destination with your question. We will confirm the relevant product page and ordering route before discussing price, availability or shipment. For broader sourcing questions, the [buying guides](/buying-guides/) page groups the ordering and regional pages in one place.

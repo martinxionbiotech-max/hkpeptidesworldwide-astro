@@ -1,6 +1,6 @@
 ---
 title: "About HK Peptides — Premium HK Peptides Supplier"
-description: "Founded in 2025, HK Peptides Worldwide provides HPLC-verified, COA-tested HK peptides with manufacturer direct shipping, professional support, and reliable global delivery."
+description: "Founded in 2025, HK Peptides Worldwide supplies HPLC-verified, COA-tested peptides with manufacturer-direct global shipping and order support."
 slug: about
 date: 2025-11-28
 ---
