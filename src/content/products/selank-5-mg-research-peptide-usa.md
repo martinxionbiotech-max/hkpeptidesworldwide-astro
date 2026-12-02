@@ -9,7 +9,7 @@ jsonLd:
     "@context": "https://schema.org"
     "@type": "Product"
     name: "Selank 5 mg research peptide USA"
-    description: "Research-grade Selank 5 mg research peptide USA. ≥98% HPLC purity. CAS: 129954-34-3. Tuftsin Analog / Anxiolytic Peptide. Lyophilized powder for laboratory research."
+    description: "Research-grade Selank 5 mg research peptide USA. ≥98% HPLC purity. CAS: 129954-34-3. Tuftsin analog. Lyophilized powder for laboratory research."
     sku: "HKPW-SELANK-5-MG-RESEARCH-PEPTIDE-USA"
     brand:
       "@type": "Brand"
@@ -24,67 +24,146 @@ reviewed_by: "HKPEPTIDE WORLDWIDE Research Team"
 last_updated: "2026-08-08"
 document_id: "HKPW-selank-5-mg-research-peptide-usa-v1.0"
 ---
-Selank 5 mg Nootropic Research Peptide USA Overview of Selank 5 mg Selank 5 mg is a synthetic neuropeptide supplied exclusively for laboratory and scientific research purposes in the United States. Commonly referenced in scientific literature for its involvement in neuropeptide signaling and cognitive-related research models , this lower-dose format is ideal for pilot studies, precision experiments, and early-phase laboratory protocols. This product is strictly for research use only ( RUO ) and not intended for human or veterinary use. Research Characteristics of Selank Neuropeptide and Cognitive Research Focus Selank is widely studied in laboratory environments for its role in neurotransmitter regulation, peptide signaling pathways, and cognitive research models . Laboratory-Grade Synthesis and Stability Manufactured using controlled peptide synthesis and purification techniques, Selank 5 mg ensures high purity, stability, and reproducibility across research applications. Advanced Safe & Reliable Packaging Standards Each vial is packaged using professional laboratory-grade systems to ensure safety, stability, and integrity during storage and transport: Tamper-evident sealed vials to ensure authenticity Sterile, airtight containment to prevent contamination Shock-absorbing protective packaging to reduce transit damage Temperature-stable materials to preserve peptide structure Clear, lab-compliant labeling for accurate identification and handling Engineered to meet the expectations of research laboratories, biotech firms, and scientific professionals across the USA . Research Applications Selank 5 mg is commonly used in neuropeptide research , cognitive pathway studies , neurotransmitter interaction analysis , and in-vitro biochemical modeling . Supplied strictly for laboratory and scientific research purposes only. Advantages and Limitations Advantages 5 mg format ideal for pilot and precision-based research Widely referenced in neuropeptide and cognitive research Stable formulation for controlled laboratory environments Professional packaging ensures safety, integrity, and reliability Limitations Not approved for human or animal use No therapeutic, clinical, or diagnostic applications Restricted exclusively to scientific research settings Frequently Asked Questions (FAQ) 1. What type of research uses Selank 5 mg? Selank is commonly studied in neuropeptide signaling, cognitive research models, and neurotransmitter interaction studies. 2. Is Selank 5 mg approved for medical or cognitive use? No. This product is strictly for laboratory and in-vitro research purposes only. 3. What makes the packaging safe and reliable? It includes tamper-evident sealing, sterile containment, shock-resistant packaging, and temperature-stable materials to ensure product integrity.
+**Document ID:** HKPW-selank-5-mg-research-peptide-usa-v1.0 | **Reviewed by:** HKPEPTIDE WORLDWIDE Research Team | **Last Updated:** 2026-08-08
 
+## Product Identity & Specifications
 
----
-
-## Expanded Research Background & Molecular Mechanisms
-
-### Structural Identity & Pharmacological Classification
-
-SELANK (Tuftsin Analog / Anxiolytic Peptide) is supplied as a 5 mg research-grade lyophilized powder for controlled laboratory investigation. CAS: 129954-34-3. The molecular architecture — H-Thr-Lys-Pro-Arg-Pro-Gly-Pro-OH — confers specific structural features that determine receptor binding kinetics, metabolic stability, and biological activity profiles relevant to preclinical research applications. Each batch is synthesized under strictly controlled solid-phase peptide synthesis (SPPS) conditions using Fmoc chemistry, purified via preparative reverse-phase HPLC, and verified through comprehensive analytical characterization including high-resolution mass spectrometry and amino acid analysis.
-
-### Primary Mechanism of Action
-
-The biological activity of SELANK is mediated through high-affinity interaction with its cognate receptor(s). Upon receptor engagement, conformational changes in the receptor-ligand complex trigger intracellular signaling cascades involving G-protein coupling, second messenger generation (cAMP, IP3, Ca²⁺), and downstream kinase activation. These signaling events culminate in transcriptional reprogramming of target genes through activation of transcription factors including CREB, NF-κB, and AP-1, depending on the specific receptor system and cell type under investigation. The concentration-response relationship typically follows classical sigmoidal kinetics with EC₅₀ values in the nanomolar to micromolar range, making SELANK suitable for dose-response experimental designs across multiple biological replicate conditions.
-
-### Downstream Signaling & Cellular Responses
-
-Research investigations have elucidated several key downstream pathways activated by SELANK:
-
-1. **MAPK/ERK Cascade:** Receptor activation → Ras → Raf → MEK → ERK1/2 phosphorylation → nuclear translocation → transcription of immediate-early genes (c-Fos, c-Jun, Egr-1) → cellular proliferation and differentiation responses. This pathway is particularly relevant in tissue remodeling, wound healing, and regenerative biology research contexts.
-
-2. **PI3K/Akt/mTOR Axis:** Parallel signaling through PI3K → PIP₃ → PDK1 → Akt phosphorylation (Thr308, Ser473) → mTORC1 activation → enhanced protein translation via 4E-BP1 and S6K1 phosphorylation. This pathway supports anabolic signaling, cell survival, and metabolic reprogramming studies.
-
-3. **JAK/STAT Pathway:** In cytokine-responsive systems, SELANK-mediated receptor dimerization recruits JAK kinases → STAT protein phosphorylation → STAT dimerization → nuclear translocation → target gene transcription. This pathway is central to immunomodulation and hematopoietic research.
-
-4. **Calcium Mobilization:** Gαq-coupled signaling → PLCβ activation → IP₃-mediated Ca²⁺ release from ER stores → calmodulin-dependent kinase (CaMK) activation → diverse cellular responses including secretion, contraction, and gene expression.
-
-### Pharmacokinetic Considerations for Research Design
-
-For laboratory research applications, several pharmacokinetic parameters inform experimental design:
-
-- **Reconstitution:** Lyophilized SELANK should be reconstituted in sterile, preservative-free aqueous buffer (PBS pH 7.4 or sterile water) to the desired stock concentration. Gentle swirling — not vortexing — is recommended to prevent peptide aggregation and ensure complete dissolution.
-- **Stability:** Reconstituted solutions maintain full biological activity for up to 30 days when stored at 2–8°C, protected from light. For extended storage, aliquot into single-use volumes and store at -20°C or -80°C. Avoid repeated freeze-thaw cycles, which can cause 3–8% activity loss per cycle due to peptide aggregation and potential oxidation of sensitive residues.
-- **Working Concentrations:** Typical in vitro working concentrations range from 1 nM to 100 μM, depending on the assay system and experimental endpoint. Preliminary dose-ranging experiments (logarithmic dilution series: 0.1, 1, 10, 100, 1000 nM and 1, 10, 100 μM) are recommended to establish the optimal concentration range for each specific research application.
-
-### Comparative Pharmacology & Research Context
-
-SELANK occupies a distinct position within the broader peptide research landscape. Compared to structurally related compounds, SELANK exhibits unique receptor selectivity profiles, signaling bias characteristics (G-protein vs. β-arrestin coupling), and pharmacokinetic properties that make it a valuable tool for dissecting specific biological pathways. Researchers should consider the following when designing comparative studies:
-
-- **Receptor Selectivity:** Verify receptor specificity through competitive binding assays using pharmacologically relevant concentrations of selective antagonists.
-- **Signaling Bias:** Quantify both G-protein-mediated (cAMP, IP₁ accumulation) and β-arrestin-mediated (receptor internalization, ERK phosphorylation) signaling to fully characterize functional selectivity.
-- **Batch Consistency:** For multi-phase research programs spanning extended time periods, procure peptide from the same manufacturing batch to eliminate batch-to-batch variability as a confounding factor.
-
-### Quality Control Verification Protocol
-
-Before initiating experimental procedures, researchers should verify:
-1. Peptide identity by mass spectrometry (observed MW within ±1.0 Da of theoretical)
-2. Purity ≥98% by analytical HPLC at 214 nm
-3. Peptide content ≥80% by quantitative amino acid analysis
-4. Endotoxin levels ≤1.0 EU/mg (critical for cell-based assays)
-5. Visual inspection: white to off-white lyophilized powder with no discoloration or clumping
-
-These verification steps ensure experimental reproducibility and data integrity across research programs.
-
-## Related Research & Resources
-
-| Resource | Description |
+| Parameter | Specification |
 |---|---|
-| **[Healing Regenerative Peptides Hub](/pillars/healing-regenerative-peptides-hub/)** | Complete research overview & methodology hub |
-| **[Selank 10 Mg Research Peptide Usa](/products/selank-10-mg-research-peptide-usa/)** | Related research peptide product |
-| **[Selank 5 Mg 10 Mg Research Grade Tuftsin](/products/selank-5-mg-10-mg-research-grade-tuftsin-analog-peptide-usa/)** | Related research peptide product |
-| **[Understanding Safety Discussions Around Peptides](/blog/understanding-safety-discussions-around-peptides/)** | Latest research insights & methodology |
+| **Product Name** | Selank |
+| **Fill** | 5 mg per vial |
+| **CAS Number** | 129954-34-3 |
+| **Molecular Formula** | C₃₃H₅₇N₁₁O₉ |
+| **Molecular Weight** | 751.9 Da (average); 751.4 Da (monoisotopic) |
+| **Sequence** | H-Thr-Lys-Pro-Arg-Pro-Gly-Pro-OH |
+| **Purity** | ≥98% by RP-HPLC |
+| **Appearance** | White to off-white lyophilized powder |
+| **Solubility** | Soluble in sterile water or aqueous buffer |
+| **Storage** | 2–8°C (or -20°C for extended storage), desiccated, protected from light |
+| **Classification** | Tuftsin Analog / Anxiolytic Peptide |
+| **Intended Use** | Laboratory research only |
 
-[View Complete Research Guide »](/blog/research-peptides-guide/)
+This page covers the 5 mg fill as a documentation and planning problem: what the name Selank identifies, why the Pro-Gly-Pro tail matters analytically, how a small basic heptapeptide behaves on HPLC and mass spectrometry, and how to reconcile a 5 mg label against a certificate before the first vial is opened.
+
+## What "Selank" Names: A Tuftsin Analog, Not Tuftsin
+
+Selank is a synthetic heptapeptide analog of tuftsin, the endogenous tetrapeptide Thr-Lys-Pro-Arg. The tuftsin sequence is the N-terminal four residues of Selank; the additional C-terminal Pro-Gly-Pro tripeptide is the structural feature that distinguishes the two molecules. That relationship is useful for orientation, but it is also a source of confusion in the literature, where "tuftsin" and "Selank" are sometimes discussed as if they were interchangeable reference materials.
+
+They are not. Tuftsin is a four-residue peptide with a different mass, a different sequence, and a different analytical profile. Selank is a seven-residue peptide with a free acid C-terminus. A certificate for one does not describe the other, and a purity figure from one cannot be transferred to the other. The [combined Selank 5 mg and 10 mg listing](/products/selank-5-mg-10-mg-research-grade-tuftsin-analog-peptide-usa/) is the same molecule in two fills; the tuftsin parent is a separate research material.
+
+The CAS number for this listing is 129954-34-3. That number, the sequence, the formula, and the observed mass together form the identity block. None of them is sufficient alone. A catalogue entry that gives only a name and a CAS number is a starting point for a certificate review, not a substitute for one.
+
+## The Heptapeptide Sequence and Its Pro-Gly-Pro Tail
+
+The sequence is H-Thr-Lys-Pro-Arg-Pro-Gly-Pro-OH. Read from the N-terminus, it contains one threonine, one lysine, one arginine, three prolines, one glycine, and a free acid C-terminus. There are no aromatic residues: no tyrosine, no tryptophan, no phenylalanine, no histidine. There are no sulfur-containing residues: no cysteine, no methionine. The molecule is small even by peptide standards, with a mass of about 752 Da.
+
+The Pro-Gly-Pro tail is the part of the sequence most often discussed in the Selank literature. Proline-rich segments are conformationally restricted, and the Pro-Gly-Pro motif can populate cis and trans arrangements around the proline bonds. That has an analytical consequence: reversed-phase HPLC may show a broader main peak or a small partially resolved shoulder when the method does not allow the conformers to equilibrate. A shoulder is not automatically an impurity, and an impurity is not automatically a conformer; the method and the reference standard are what distinguish them.
+
+The tail also affects digestion-based identity work. Trypsin cleaves C-terminal to lysine and arginine, but the Lys-Pro and Arg-Pro bonds here are generally resistant because proline follows the basic residue. A peptide-mapping method therefore needs a different protease, such as Glu-C or thermolysin, or a chemical cleavage step. The resulting fragments are short and hydrophilic and may elute near the solvent front on a standard C18 column, so the method needs a column and gradient appropriate to short fragments.
+
+## Mass, Formula, and Charge
+
+The formula C₃₃H₅₇N₁₁O₉ corresponds to an average mass of 751.9 Da and a monoisotopic mass of about 751.4 Da. The two values are consistent with the same sequence; the difference is the averaging convention. A certificate should state which value it is comparing against, because a 0.5 Da discrepancy can look like an identity failure when it is only a convention mismatch.
+
+At pH 7.4, the N-terminal amino group and the lysine and arginine side chains carry positive charge, while the C-terminal carboxylate carries negative charge. The net charge is approximately +2, and the calculated isoelectric point is high, above 10. The peptide is therefore basic and water-soluble, but it also adsorbs readily to glass and some plastics at low concentration. Low-binding tubes and a recorded solution pH are practical controls, not optional refinements.
+
+For electrospray ionization, a 752 Da peptide usually appears as a singly charged ion near m/z 752.9 and a doubly charged ion near m/z 376.9. Sodium and potassium adducts can appear at about +22 and +38 Da above the protonated ion. MALDI-TOF typically gives a singly charged peak near 752.9, often with a sodium adduct nearby. A spectrum that shows only one peak without an isotope envelope or adduct pattern is thin evidence; a spectrum with the expected pattern and a deconvoluted mass near 751.9 is stronger.
+
+## Analytical Control for a Small Basic Peptide
+
+The primary purity method is reversed-phase HPLC at 214 nm. The 214 nm wavelength detects the peptide backbone, which is essential here because the molecule has no aromatic chromophore. A 280 nm channel is not useful for Selank: there is no tryptophan, tyrosine, or phenylalanine to absorb at that wavelength. A certificate that reports purity at 280 nm for this peptide is reporting a signal from something other than the peptide.
+
+Mass spectrometry provides the identity check. Electrospray in positive mode should produce the charge states described above; MALDI-TOF provides a complementary singly charged mass. The certificate should report the observed mass and the ionization mode, not merely "MS conforms." For a seven-residue peptide, a deconvoluted mass within about 0.5 Da of theory is a reasonable identity criterion.
+
+Amino-acid analysis provides composition and peptide content. The sequence contains no tryptophan or cysteine, so the usual hydrolysis caveats for those residues do not apply. It does contain threonine, which can be partially destroyed by acid hydrolysis if the hydrolysis time is excessive; a low threonine recovery is a method question before it is a batch question. The composition table should be read against the known sequence, and the hydrolysis protocol should be stated.
+
+The remaining panel is conventional: Karl Fischer for water, LAL for endotoxin, and a visual check of the lyophilized cake. The counterion should be stated as well. TFA-based purification commonly leaves a trifluoroacetate salt, which adds to powder mass without adding to peptide mass. The [quality-verification hub](/pillars/peptide-quality-verification-hub/) and the [COA guide](/blog/coa-tested-peptides/) set out the document chain in more detail.
+
+## Purity, Peptide Content, and the Fill Basis
+
+HPLC purity and peptide content answer different questions. "≥98% HPLC" is a peak-area statement: the main peak accounts for at least 98% of the integrated UV signal under the stated method. It says nothing directly about the mass of peptide in the vial. Water, counterions, residual solvents, and non-chromophoric material do not appear in that percentage. Peptide content by amino-acid analysis, specified here as ≥80% net peptide, is the mass-fraction estimate that connects the powder to the peptide.
+
+The distinction is especially important at a 5 mg fill. A vial labelled 5 mg may be filled to 5 mg of total powder, to 5 mg of peptide, or to a fill intended to deliver 5 mg of peptide after content correction. The label alone does not say which convention was used. If 5 mg is total powder and peptide content is 80%, the net peptide is about 4 mg. If 5 mg is peptide mass, the powder mass is higher. The certificate must state the fill basis, and the receiving record must carry it forward.
+
+The absolute size of the gap is smaller than at a 10 mg fill, but the relative effect on planning is the same. A 20% content gap is 1 mg per vial. That is a meaningful fraction of a 5 mg pack, especially when the material is being used for a pilot with a fixed number of assay points. Do not plan an assay on the label figure alone. Use the batch-specific peptide content and record the calculation.
+
+## The 5 mg Pack as an Inventory Unit
+
+The 5 mg fill is a pilot-scale unit. At the stated ≥80% peptide content, it contains roughly 4 mg of net peptide if the fill is total powder. At 25 µg of peptide per assay, that is about 160 assays in theory; at 50 µg, about 80; at 100 µg, about 40. Dead volume, standards, and failed runs reduce those numbers. The arithmetic is not a clinical calculation; it is a way to decide whether one vial is enough for the planned plate count.
+
+The 5 mg size is useful when a study needs a small number of conditions, when a method is still being qualified, or when the cost of a failed pilot should be contained. It is less useful when a study will run for months and consume material across many plates, because a single small vial means repeated openings and repeated exposure to moisture. The [10 mg Selank listing](/products/selank-10-mg-research-peptide-usa/) is the same molecule at a larger fill; the choice between them is a planning decision, not an identity decision.
+
+Pack size also affects the certificate review. A 5 mg lot and a 10 mg lot of the same molecule may share a molecule-level specification but will have different fill and reconciliation math. Do not copy the 10 mg certificate's calculation onto the 5 mg pack. Use the document whose lot and fill match the labels in hand.
+
+## Receiving and Documentation Sequence
+
+A repeatable receiving sequence is more useful than a checklist that varies by receiver. Start in quarantine: inspect the outer packaging, the desiccant, and any temperature indicator before the vials are accepted into inventory. Then count the vials against the packing list and read every label. The label should carry the product name, the fill, the lot, the SKU, and the storage condition. A label that omits the fill or lot is a hold point, not a cosmetic issue.
+
+Next, match the certificate to the labels. Check the lot number, the document ID, the fill basis, the methods, and the retest date. The certificate should describe the material in the vial, not the material in a neighbouring SKU. A certificate from a 10 mg lot does not release a 5 mg lot, even if the peptide sequence is identical. If the certificate and label disagree on fill or lot, stop and request the correct document.
+
+Inspect the cake through the vial. A lyophilized peptide normally appears as a white to off-white plug or powder; melting, shrinkage, discoloration, or a wet appearance is a reason to quarantine and photograph. Weighing a sealed vial is useful only if the empty-vial tare is known; otherwise the gross weight is a shipping check, not a fill verification. Record the pack ID, vial IDs, storage location, receiving date, and operator, and reserve at least one vial as a retention sample if the pack contains more than one.
+
+The [complete research guide](/pillars/complete-guide-research-peptides/) and the [protocol note](/blog/why-peptide-research-protocols-matter-in-2026/) provide the broader documentation context. The [safety-discussion primer](/blog/understanding-safety-discussions-around-peptides/) is a useful companion when a receiving SOP is being written for a new laboratory.
+
+## Vial-Level Records and Storage
+
+After a vial is opened, its identity record should travel with it. Label the vial with the pack ID, the vial number, the opening date, the solvent, the volume, and the resulting concentration. If the material is subdivided, label each tube with the same pack and vial identifiers plus a sub-aliquot number. A tube labelled only "Selank" is not traceable to a lot.
+
+Store lyophilized material at 2–8°C, or at -20°C for longer storage, desiccated and protected from light. Let a cold vial equilibrate to room temperature before opening, so that condensation forms on the outside rather than inside. For reconstituted material, the current documentation describes a 2–8°C hold protected from light; if a longer hold is needed, aliquot into single-use volumes and freeze at -20°C or -80°C. Avoid repeated freeze-thaw cycles, which introduce an uncontrolled variable in concentration and aggregation.
+
+The peptide has no aromatic chromophore, so visual inspection of a solution is not a concentration check. A clear solution can be under-concentrated, and a slightly hazy solution can be a sign of aggregation or undissolved material. Record clarity at preparation and again before use; those observations are what make a later anomaly interpretable. The [research-peptides guide](/blog/research-peptides-guide/) and the [DSIP 5 mg listing](/products/dsip-5-mg-research-peptide-usa/) show how the same pack-level logic is applied to another small peptide.
+
+## The Author's Take
+
+**Position:** On a 5 mg Selank vial, the fill basis and peptide content are more consequential than the headline purity number. The molecule is small, basic, and chromophore-poor, so the analytical panel has to be chosen deliberately; a generic protein method will not answer the right questions.
+
+**Reasoning:** Selank has no aromatic residues, so 280 nm is useless and 214 nm is the primary channel. It has no cysteine or methionine, so the usual sulfur-oxidation concerns do not apply, but the proline-rich tail can produce conformer-related peak shape that looks like impurity. The 5 mg fill contains about 4 mg of net peptide at 80% content, and that figure, not the label, determines how many assays the vial supports. The certificate is the document that ties those facts together.
+
+**Disclosure:** I write product documentation for HKPEPTIDE WORLDWIDE. This page is about identity, analytical control, pack planning, and documentation for laboratory research material. It is not a statement about Selank's effects in humans or animals, and it is not a protocol for administration.
+
+## Frequently Asked Questions
+
+**Q: Is Selank the same as tuftsin?**
+
+No. Tuftsin is the four-residue peptide Thr-Lys-Pro-Arg. Selank is a seven-residue synthetic analog that extends the tuftsin sequence with a C-terminal Pro-Gly-Pro tail. The two have different sequences, masses, and certificates.
+
+**Q: Why is the CAS number important?**
+
+The CAS number is one identity anchor among several. For this listing it is 129954-34-3, but it should be read together with the sequence, formula, and observed mass. A CAS number alone does not establish purity, content, or fill.
+
+**Q: Why is 280 nm not used for purity?**
+
+Selank contains no tryptophan, tyrosine, or phenylalanine, so it has no useful absorbance at 280 nm. The practical purity wavelength is 214 nm, which detects the peptide backbone. A 280 nm purity figure for this peptide would be measuring something else.
+
+**Q: Does ≥98% HPLC mean 98% peptide?**
+
+No. It is a peak-area measure under the stated HPLC method. Peptide content by amino-acid analysis is a separate measurement and is specified here as ≥80% net peptide. The two numbers answer different questions.
+
+**Q: Is the 5 mg fill 5 mg of peptide?**
+
+Not necessarily. The label may refer to total powder, peptide mass, or a fill intended to deliver 5 mg of peptide after content correction. Check the certificate's fill basis. At 80% content, a 5 mg total-powder fill contains about 4 mg of net peptide.
+
+**Q: How should Selank be stored?**
+
+Store lyophilized material at 2–8°C, or at -20°C for longer storage, desiccated and protected from light. Let the vial equilibrate to room temperature before opening. Reconstituted material should be held at 2–8°C, protected from light, and aliquoted for longer storage rather than repeatedly freeze-thawed.
+
+**Q: Should I choose the 5 mg or the 10 mg fill?**
+
+Choose the 5 mg fill for a pilot, a method-qualification run, or a study with a small number of conditions. Choose the [10 mg fill](/products/selank-10-mg-research-peptide-usa/) when the assay count or the study duration would otherwise require repeated openings of a small vial. The molecule is the same; the planning math is different.
+
+**Q: Can I use a certificate from another Selank lot?**
+
+No. Certificates are lot- and fill-specific. A certificate from a 10 mg lot does not release a 5 mg lot, even when the sequence is identical. Match the lot, fill, and SKU on the label to the document.
+
+## Sources
+
+- Vyunova TV, Andreeva LA, Shevchenko KV, et al. Peptide-based anxiolytics: the molecular aspects of heptapeptide Selank biological activity. *Protein Pept Lett.* 2018;25(10):914–923. [doi:10.2174/0929866525666180925144642](https://doi.org/10.2174/0929866525666180925144642)
+- Fridkin M, Najjar VA. Tuftsin: its chemistry, biology, and clinical potential. *Crit Rev Biochem Mol Biol.* 1989;24(1):1–40. [doi:10.3109/10409238909082550](https://doi.org/10.3109/10409238909082550)
+- Siemion IZ, Kluczyk A. Tuftsin: on the 30-year anniversary of Victor Najjar's discovery. *Peptides.* 1999;20(5):645–674. [doi:10.1016/S0196-9781(99)00019-4](<https://doi.org/10.1016/S0196-9781(99)00019-4>)
+- National Center for Biotechnology Information. PubChem compound record for Selank, CID 11765600. [pubchem.ncbi.nlm.nih.gov/compound/11765600](https://pubchem.ncbi.nlm.nih.gov/compound/11765600)
+- International Council for Harmonisation. ICH Q1A(R2): Stability Testing of New Drug Substances and Products. [ich.org/page/quality-guidelines](https://www.ich.org/page/quality-guidelines)
+- U.S. Food and Drug Administration. Container Closure Systems for Packaging Human Drugs and Biologics (guidance for industry). [fda.gov](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/container-closure-systems-packaging-human-drugs-and-biologics)
+
+## Compliance Statement
+
+**FOR LABORATORY RESEARCH USE ONLY.** Not for human or veterinary diagnostic, therapeutic, or prophylactic use. Not a dietary supplement, pharmaceutical ingredient, or approved drug. This product is not approved for human or animal use, and it has no therapeutic, clinical, or diagnostic application. Researchers must comply with all applicable institutional, local, and national regulations.
