@@ -19,7 +19,10 @@ const {
 
 const siteUrl = 'https://hkpeptides.net';
 const pageUrl = canonical ? `${siteUrl}${canonical}` : new URL(Astro.url.pathname, siteUrl).href;
-const brandTitle = title.includes('HK Peptides Worldwide') ? title : `${title} — HK Peptides Worldwide`;
+const composedTitle = title.includes('HK Peptides Worldwide') ? title : `${title} — HK Peptides Worldwide`;
+const brandTitle = composedTitle.length > 60
+  ? `${composedTitle.slice(0, 57).replace(/\s+\S*$/, '')}…`
+  : composedTitle;
 ---
 
 <!doctype html>

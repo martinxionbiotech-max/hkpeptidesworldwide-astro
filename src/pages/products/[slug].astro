@@ -24,23 +24,23 @@ const pageUrl = `${siteUrl}${Astro.url.pathname}`;
 
 // --- Build Product schema (from frontmatter jsonLd.product, completed with url/image/category) ---
 const baseProduct = (jsonLd && jsonLd.product) || {};
-// Offers: Google requires Product markup to carry "offers", "review" or
-// "aggregateRating" — a bare Product node raises
-// "Either offers, review, or aggregateRating should be specified".
-// The frontmatter already carries an inquiry-type Offer (no price: product pages
-// show no price, so no price/priceCurrency may be emitted); we complete it with
-// the page URL and the seller and carry over any rating/review data present.
+// Only emit an Offer when a real price exists. An Offer without price or
+// priceSpecification.price fails Product rich-result validation; a quote-only
+// product should not pretend to have a price.
 const baseOffer = (baseProduct.offers && typeof baseProduct.offers === 'object') ? baseProduct.offers : {};
-const offersSchema = {
+const offerPrice = baseOffer.price ?? price;
+const hasOfferPrice = offerPrice !== undefined && offerPrice !== null && String(offerPrice).trim() !== '' && !Number.isNaN(Number(offerPrice));
+const offersSchema = hasOfferPrice ? {
   '@type': 'Offer',
   url: pageUrl,
+  price: Number(offerPrice),
+  priceCurrency: baseOffer.priceCurrency || 'USD',
   availability: baseOffer.availability || 'https://schema.org/InStock',
   itemCondition: baseOffer.itemCondition || 'https://schema.org/NewCondition',
   businessFunction: baseOffer.businessFunction || 'https://schema.org/Sell',
   seller: baseOffer.seller || { '@type': 'Organization', name: 'HKPEPTIDE WORLDWIDE', url: siteUrl },
   ...(baseOffer.eligibleRegion ? { eligibleRegion: baseOffer.eligibleRegion } : {}),
-  ...(baseOffer.price ? { price: baseOffer.price, priceCurrency: baseOffer.priceCurrency || 'USD' } : {}),
-};
+} : null;
 
 const productSchema = {
   '@context': 'https://schema.org',
@@ -52,7 +52,7 @@ const productSchema = {
   ...(imageSrc ? { image: `${siteUrl}${imageSrc}` } : {}),
   ...(category ? { category } : {}),
   url: pageUrl,
-  offers: offersSchema,
+  ...(offersSchema ? { offers: offersSchema } : {}),
   ...(baseProduct.aggregateRating ? { aggregateRating: baseProduct.aggregateRating } : {}),
   ...(baseProduct.review ? { review: baseProduct.review } : {}),
 };
