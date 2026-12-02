@@ -151,3 +151,12 @@ HGH activates the full GHR signaling cascade including both IGF-1-dependent and 
 
 ---
 *© 2026 HKPEPTIDE WORLDWIDE. All rights reserved. Document ID: HKPW-hgh-40-mg-recombinant-growth-hormone-res-v1.0*
+
+## Pack-size planning note
+
+This listing is the **HGH 40 mg** pack: **40 mg × 10 vials**, SKU `HKPW-HGH-40-MG-×-10-vials`. The pack contains 10 labelled vials; at the stated fill, the total nominal content is approximately **400 mg**. Treat the pack as one inventory unit, then track each vial separately after receipt.
+
+Pack size changes the receiving and documentation workload more than the identity of the material. Record the SKU, dosage, receipt date and any visible damage before placing the vials into storage. Do not split the pack without updating the inventory record, and do not substitute a certificate from a neighbouring product for the certificate that belongs to this SKU.
+
+If the pack label or certificate does not match this listing, stop and request the correct document before use. This note is a logistics aid; it does not change the specifications in the table above.
+

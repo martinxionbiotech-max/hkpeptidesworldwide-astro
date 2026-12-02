@@ -147,3 +147,12 @@ Strategic amino acid substitutions confer enhanced metabolic stability and reduc
 
 ---
 *© 2026 HKPEPTIDE WORLDWIDE. All rights reserved. Document ID: HKPW-cagrilintide-10-mg-amylin-analog-researc-v1.0*
+
+## Pack-size planning note
+
+This listing is the **Cagrilintide 10 mg** pack: **10 mg × 10 vials**, SKU `HKPW-CAGRILINTIDE-10-MG-AMYLIN-ANALOG-RESEARCH-PEPTIDE-`. The pack contains 10 labelled vials; at the stated fill, the total nominal content is approximately **100 mg**. Treat the pack as one inventory unit, then track each vial separately after receipt.
+
+Pack size changes the receiving and documentation workload more than the identity of the material. Record the SKU, dosage, receipt date and any visible damage before placing the vials into storage. Do not split the pack without updating the inventory record, and do not substitute a certificate from a neighbouring product for the certificate that belongs to this SKU.
+
+If the pack label or certificate does not match this listing, stop and request the correct document before use. This note is a logistics aid; it does not change the specifications in the table above.
+
