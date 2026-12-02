@@ -20,7 +20,7 @@ jsonLd:
     "@context": "https://schema.org"
     "@type": "Product"
     name: "BPC-157 + TB-500 Combination BPC-157 10mg + TB-500 10mg — Research-Grade Pre-Formulated Healing Peptide Blend"
-    description: "Research-grade BPC-157 + TB-500 Combination BPC-157 10mg + TB-500 10mg — Research-Grade Pre-Formulated Healing Peptide Blend. ≥99% HPLC purity. CAS: 137525-51-0. Cytoprotective Pentadecapeptide. Lyophilized powder for laboratory research."
+    description: "Research-grade BPC-157 + TB-500 combination kit, 10 mg + 10 mg, supplied as two lyophilized components. ≥99% HPLC. Laboratory research use only."
     sku: "HKPW-BPC-157-TB-500-10-MG-RESEARCH-PEPTIDE-COMBINATION-"
     brand:
       "@type": "Brand"

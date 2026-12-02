@@ -20,7 +20,7 @@ jsonLd:
     "@context": "https://schema.org"
     "@type": "Product"
     name: "Nicotinamide Adenine Dinucleotide (NAD+) 500 mg — Research-Grade Essential Cellular Coenzyme"
-    description: "Research-grade Nicotinamide Adenine Dinucleotide (NAD+) 500 mg — Research-Grade Essential Cellular Coenzyme. ≥98% HPLC purity. CAS: 53-84-9. Cellular Coenzyme. Lyophilized powder for laboratory research."
+    description: "Research-grade Nicotinamide Adenine Dinucleotide (NAD+) 500 mg, ≥99% HPLC, CAS 53-84-9. Lyophilized powder for laboratory research."
     sku: "HKPW-NAD-E2-81-BA-500-MG-CELLULAR-METABOLISM-RESEARCH-U"
     brand:
       "@type": "Brand"
