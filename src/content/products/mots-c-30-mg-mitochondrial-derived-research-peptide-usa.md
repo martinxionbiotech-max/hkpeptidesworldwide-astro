@@ -35,7 +35,7 @@ jsonLd:
         name: "What is MOTS-c 30 mg best suited for?"
         acceptedAnswer:
           "@type": "Answer"
-          text: "MOTS-c 30 mg is ideal for multi-phase laboratory research protocols including extended time-course studies, multi-tissue comparative analyses, comprehensive dose-response profiling, combination studies with other mitochondrial peptides, and large-scale gene expression experiments requiring multiple biological replicates."
+          text: "MOTS-c 30 mg is ideal for multi-phase laboratory research protocols including extended time-course studies, multi-tissue comparative analyses, full dose-response profiling, combination studies with other mitochondrial peptides, and large-scale gene expression experiments requiring multiple biological replicates."
       - "@type": "Question"
         name: "What is the origin and molecular identity of MOTS-c?"
         acceptedAnswer:
@@ -86,7 +86,7 @@ document_id: "HKPW-mots-c-30-mg-mitochondrial-derived-research-peptid-v1.0"
 
 ## 1. Product Identity & Specifications
 
-MOTS-c 30 mg is the mid-to-high range research configuration in HKPEPTIDE WORLDWIDE's MOTS-c product line. This dosage is engineered for multi-phase experimental protocols, comparative pharmacology studies, and comprehensive metabolic profiling requiring sustained material supply across multiple experimental arms. The 30 mg format delivers the identical mitochondrial-derived 16-amino acid peptide with the full AMPK-activating, nuclear-targeting biological activity that has established MOTS-c as a cornerstone reference compound in mitonuclear communication research (PMID: 25738459).
+MOTS-c 30 mg is the mid-to-high range research configuration in HKPEPTIDE WORLDWIDE's MOTS-c product line. This dosage is engineered for multi-phase experimental protocols, comparative pharmacology studies, and metabolic profiling requiring sustained material supply across multiple experimental arms. The 30 mg format delivers the identical mitochondrial-derived 16-amino acid peptide with the full AMPK-activating, nuclear-targeting biological activity that has established MOTS-c as a cornerstone reference compound in mitonuclear communication research (PMID: 25738459).
 
 | Parameter | Specification |
 |---|---|
@@ -126,7 +126,7 @@ MOTS-c is translated from a 51-nucleotide sORF within the MT-RNR1 gene on mitoch
 
 ### 3.2 Nuclear Translocation and Chromatin Interaction
 
-MOTS-c's nuclear translocation is size- and charge-dependent. At 2174.6 Da with a net charge of +3, MOTS-c is within the passive diffusion limit of the nuclear pore complex (~40 kDa). However, the rapidity and efficiency of nuclear accumulation suggest that active transport mechanisms may contribute. Once inside the nucleus, MOTS-c interacts directly with chromatin. ChIP-seq analyses have mapped MOTS-c binding sites to promoter regions of genes involved in: oxidative phosphorylation (NDUFA, SDH, COX subunits), mitochondrial biogenesis (PPARGC1A encoding PGC-1α, NRF1, TFAM), antioxidant defense (SOD2, CAT, GPX1, PRDX3), and one-carbon metabolism (MTHFD2, MTHFD1L, SHMT2). This chromatin-binding profile is consistent with MOTS-c functioning as a transcriptional co-regulator that coordinates the expression of nuclear-encoded mitochondrial genes (PMID: 29983354).
+MOTS-c's nuclear translocation is size- and charge-dependent. At 2174.6 Da with a net charge of +3, MOTS-c is within the passive diffusion limit of the nuclear pore complex (~40 kDa). But the rapidity and efficiency of nuclear accumulation suggest that active transport mechanisms may contribute. Once inside the nucleus, MOTS-c interacts directly with chromatin. ChIP-seq analyses have mapped MOTS-c binding sites to promoter regions of genes involved in: oxidative phosphorylation (NDUFA, SDH, COX subunits), mitochondrial biogenesis (PPARGC1A encoding PGC-1α, NRF1, TFAM), antioxidant defense (SOD2, CAT, GPX1, PRDX3), and one-carbon metabolism (MTHFD2, MTHFD1L, SHMT2). This chromatin-binding profile is consistent with MOTS-c functioning as a transcriptional co-regulator that coordinates the expression of nuclear-encoded mitochondrial genes (PMID: 29983354).
 
 ### 3.3 AMPK Activation: The MTHFD2-AICAR Axis
 
@@ -145,7 +145,7 @@ The 30 mg MOTS-c configuration is ideally suited for:
 - **Extended Time-Course Studies:** Daily MOTS-c treatment (1–50 μM) over 7–14 days with longitudinal assessment of mitochondrial mass (MitoTracker), respiration (Seahorse), and gene expression
 - **Multi-Tissue Comparative Analyses:** Parallel treatment of myotubes (C2C12), hepatocytes (HepG2), adipocytes (3T3-L1), and neuronal cells (SH-SY5Y) with identical MOTS-c lots
 - **Combination Pharmacology:** MOTS-c co-treatment with humanin, SS-31, AICAR, metformin, or NAD⁺ precursors (NMN, NR) to assess additive, synergistic, or antagonistic interactions
-- **Comprehensive Gene Expression Profiling:** RNA-seq with sufficient biological replicates (n=6–9) for robust differential expression and pathway enrichment analysis
+- **Detailed Gene Expression Profiling:** RNA-seq with sufficient biological replicates (n=6–9) for robust differential expression and pathway enrichment analysis
 - **One-Carbon Metabolism Studies:** LC-MS metabolomics for quantification of folate cycle intermediates (THF species, AICAR, SAM, SAH) in MOTS-c-treated vs. control cells
 - **Nuclear Fractionation and ChIP:** Large-scale nuclear extract preparation for MOTS-c ChIP-seq and identification of genomic binding sites
 
@@ -210,7 +210,7 @@ This convergence explains why MOTS-c is described as an "exercise mimetic" and s
 ## 9. Frequently Asked Questions
 
 ### Q1: How many vials of MOTS-c 30 mg do I need for a full research program?
-A typical multi-phase research program (e.g., dose-response × 3 cell lines × 3 time points × 3 biological replicates) requires approximately 15–25 mg of MOTS-c, making the 30 mg vial sufficient for a comprehensive experimental design with substantial material to spare for confirmatory experiments. Researchers planning large-scale RNA-seq or metabolomics studies with 9+ replicates per condition should consider the 40 mg format.
+A typical multi-phase research program (e.g., dose-response × 3 cell lines × 3 time points × 3 biological replicates) requires approximately 15–25 mg of MOTS-c, making the 30 mg vial sufficient for a experimental design with substantial material to spare for confirmatory experiments. Researchers planning large-scale RNA-seq or metabolomics studies with 9+ replicates per condition should consider the 40 mg format.
 
 ### Q2: Can MOTS-c be combined with AICAR in research protocols?
 Yes, and this combination is mechanistically informative. Since MOTS-c activates AMPK by causing endogenous AICAR accumulation through MTHFD2 inhibition, the addition of exogenous AICAR can be used to test whether MOTS-c effects are fully recapitulated by AICAR alone (suggesting AMPK-dependent mechanisms) or whether MOTS-c produces additional AICAR-independent effects (e.g., nuclear gene regulation). Such combinatorial experiments are valuable for dissecting the relative contributions of AMPK-dependent and AMPK-independent MOTS-c activities.

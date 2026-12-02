@@ -33,7 +33,7 @@ Tesamorelin 5 mg Research Peptide Overview of Tesamorelin 5 mg Tesamorelin 5 mg 
 
 ### Structural Identity & Pharmacological Classification
 
-TESAMORELIN (GHRH Analog) is supplied as a 5 mg research-grade lyophilized powder for controlled laboratory investigation. CAS: 218949-48-5. The molecular architecture — trans-3-hexenoyl-GHRH (1-44)-NH2 — confers specific structural features that determine receptor binding kinetics, metabolic stability, and biological activity profiles relevant to preclinical research applications. Each batch is synthesized under strictly controlled solid-phase peptide synthesis (SPPS) conditions using Fmoc chemistry, purified via preparative reverse-phase HPLC, and verified through comprehensive analytical characterization including high-resolution mass spectrometry and amino acid analysis.
+TESAMORELIN (GHRH Analog) is supplied as a 5 mg research-grade lyophilized powder for controlled laboratory investigation. CAS: 218949-48-5. The molecular architecture — trans-3-hexenoyl-GHRH (1-44)-NH2 — confers specific structural features that determine receptor binding kinetics, metabolic stability, and biological activity profiles relevant to preclinical research applications. Each batch is synthesized under strictly controlled solid-phase peptide synthesis (SPPS) conditions using Fmoc chemistry, purified via preparative reverse-phase HPLC, and verified through detailed analytical characterisation including high-resolution mass spectrometry and amino acid analysis.
 
 ### Primary Mechanism of Action
 

@@ -216,7 +216,7 @@ HKPEPTIDE WORLDWIDE offers the following GHK-Cu dosage range:
 | **Research Maturity** | >50 years, >100 publications | Limited | Limited |
 | **Key Distinction** | Gold-standard copper peptide for ECM research | Ala substitution reduces stability | Primarily cosmetic, not research-grade |
 
-GHK-Cu's unsurpassed copper-binding affinity, multi-decade research pedigree, and comprehensive biological profile make it the reference standard for copper peptide research.
+GHK-Cu's unsurpassed copper-binding affinity, multi-decade research pedigree, and detailed biological profile make it the reference standard for copper peptide research.
 
 ---
 

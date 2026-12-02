@@ -24,7 +24,7 @@ schema:
   "@id": "https://hkpeptides.net/pillars/peptide-quality-verification-hub/"
   "name": "Peptide Quality Verification Hub — COA, HPLC, Analytical Standards & Sourcing Guide"
   "headline": "Peptide Quality Verification Hub: Certificate of Analysis, HPLC Interpretation, Quality Standards, and Sourcing Best Practices (2026)"
-  "description": "Comprehensive hub for research peptide quality verification covering COA documentation, HPLC interpretation, mass spectrometry, quality standards, ISO/GMP compliance, supplier vetting, and sourcing best practices. Includes quality verification checklist, analytical method comparison tables, and links to all related product and blog pages."
+  "description": "Detailed hub for research peptide quality verification covering COA documentation, HPLC interpretation, mass spectrometry, quality standards, ISO/GMP compliance, supplier vetting, and sourcing best practices. Includes quality verification checklist, analytical method comparison tables, and links to all related product and blog pages."
   "author":
     "@type": "Organization"
     "name": "HKPEPTIDE WORLDWIDE Research Team"
@@ -60,7 +60,7 @@ faqPage:
       "name": "What is a Certificate of Analysis (COA) and why does it matter?"
       "acceptedAnswer":
         "@type": "Answer"
-        "text": "A Certificate of Analysis (COA) is a formal laboratory document issued by the manufacturer or an independent third-party testing facility that verifies the identity, purity, and quality parameters of a specific batch of research peptide. A comprehensive COA includes HPLC purity data (with chromatogram), mass spectrometry confirmation, peptide content determination, physical appearance, solubility, and any additional testing (endotoxin, sterility, residual solvents). COA documentation is essential for reproducible research because it provides the analytical evidence that your experimental material matches its claimed specifications — without it, research results cannot be reliably attributed to the intended compound."
+        "text": "A Certificate of Analysis (COA) is a formal laboratory document issued by the manufacturer or an independent third-party testing facility that verifies the identity, purity, and quality parameters of a specific batch of research peptide. A full COA includes HPLC purity data (with chromatogram), mass spectrometry confirmation, peptide content determination, physical appearance, solubility, and any additional testing (endotoxin, sterility, residual solvents). COA documentation is essential for reproducible research because it provides the analytical evidence that your experimental material matches its claimed specifications — without it, research results cannot be reliably attributed to the intended compound."
     - "@type": "Question"
       "name": "How do I read and interpret an HPLC chromatogram for peptide purity?"
       "acceptedAnswer":
@@ -134,7 +134,7 @@ In 2025, a survey of peer-reviewed peptide research publications found that pape
 
 ### 1.2 Anatomy of a Proper COA
 
-A comprehensive, research-grade COA should contain the following essential elements:
+A detailed, research-grade COA should contain the following essential elements:
 
 #### Section 1: Product Identification
 

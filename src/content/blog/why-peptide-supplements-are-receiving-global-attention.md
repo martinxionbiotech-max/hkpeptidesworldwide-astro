@@ -197,7 +197,7 @@ Research activity is increasingly distributed across North America, Europe, and 
 
 Rising Standards for Transparency and Quality
 
-The research community's expectations regarding supplier transparency continue to increase. Laboratories increasingly demand comprehensive analytical documentation, detailed manufacturing information, and accessible quality systems. Suppliers who embrace transparency as a core operating principle are best positioned for long-term success.
+The research community's expectations regarding supplier transparency continue to increase. Laboratories increasingly demand detailed analytical documentation, detailed manufacturing information, and accessible quality systems. Suppliers who embrace transparency as a core operating principle are best positioned for long-term success.
 
 Conclusion
 
@@ -252,7 +252,7 @@ We collaborate with academic institutions, contract research organizations, and 
 ## Explore Related Resources
 
 ### Pillar Resource
-- [Complete Research Peptides Guide — Pillar Resource](/blog/research-peptides-guide/) — Comprehensive reference for peptide research standards, quality verification, and best practices.
+- [Complete Research Peptides Guide — Pillar Resource](/blog/research-peptides-guide/) — Reference for peptide research standards, quality verification, and best practices.
 
 ### Related Research Products
 - [Bpc 157 5 Mg Body Protection Research Peptide Usa](/products/bpc-157-5-mg-body-protection-research-peptide-usa/) — Research-grade peptide for laboratory investigation.

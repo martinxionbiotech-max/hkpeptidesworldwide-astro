@@ -74,7 +74,7 @@ We collaborate with academic institutions, contract research organizations, and 
 ## Explore Related Resources
 
 ### Pillar Resource
-- [Complete Research Peptides Guide — Pillar Resource](/blog/research-peptides-guide/) — Comprehensive reference for peptide research standards, quality verification, and best practices.
+- [Complete Research Peptides Guide — Pillar Resource](/blog/research-peptides-guide/) — Reference for peptide research standards, quality verification, and best practices.
 
 ### Related Research Products
 - [GHK-Cu 100mg Research Compound](/products/ghk-cu-100-mg-copper-peptide-research-compound-usa/) — High-purity copper peptide for dermatological research.

@@ -33,7 +33,7 @@ Retatrutide 60 mg Research Peptide Overview of Retatrutide 60 mg Retatrutide 60 
 
 ### Structural Identity & Pharmacological Classification
 
-RETATRUTIDE (Triple GIP/GLP-1/GCGR Receptor Agonist) is supplied as a 60 mg research-grade lyophilized powder for controlled laboratory investigation. CAS: 2381089-83-2. The molecular architecture — Triple GIP/GLP-1/GCGR agonist — confers specific structural features that determine receptor binding kinetics, metabolic stability, and biological activity profiles relevant to preclinical research applications. Each batch is synthesized under strictly controlled solid-phase peptide synthesis (SPPS) conditions using Fmoc chemistry, purified via preparative reverse-phase HPLC, and verified through comprehensive analytical characterization including high-resolution mass spectrometry and amino acid analysis.
+RETATRUTIDE (Triple GIP/GLP-1/GCGR Receptor Agonist) is supplied as a 60 mg research-grade lyophilized powder for controlled laboratory investigation. CAS: 2381089-83-2. The molecular architecture — Triple GIP/GLP-1/GCGR agonist — confers specific structural features that determine receptor binding kinetics, metabolic stability, and biological activity profiles relevant to preclinical research applications. Each batch is synthesized under strictly controlled solid-phase peptide synthesis (SPPS) conditions using Fmoc chemistry, purified via preparative reverse-phase HPLC, and verified through detailed analytical characterisation including high-resolution mass spectrometry and amino acid analysis.
 
 ### Primary Mechanism of Action
 

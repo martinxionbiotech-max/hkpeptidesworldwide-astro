@@ -104,7 +104,7 @@ Compared to single-agent protocols: The Cag/Sema blend provides both AMY-R and G
 
 **Q: Why combine Cagrilintide and Semaglutide?**
 
-They target complementary metabolic pathways. Cagrilintide: amylin receptor → glucagon suppression + appetite. Semaglutide: GLP-1 receptor → insulin secretion + satiety. Together: dual-pathway coverage for comprehensive metabolic research.
+They target complementary metabolic pathways. Cagrilintide: amylin receptor → glucagon suppression + appetite. Semaglutide: GLP-1 receptor → insulin secretion + satiety. Together: dual-pathway coverage for metabolic research.
 
 **Q: Are the peptides co-formulated or separate?**
 

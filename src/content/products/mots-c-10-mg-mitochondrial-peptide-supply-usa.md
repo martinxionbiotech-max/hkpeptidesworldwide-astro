@@ -86,7 +86,7 @@ document_id: "HKPW-mots-c-10-mg-mitochondrial-peptide-supply-usa-v1.0"
 
 ## 1. Product Identity & Specifications
 
-MOTS-c 10 mg is the entry-level research configuration in HKPEPTIDE WORLDWIDE's comprehensive MOTS-c product line. This dosage is specifically designed for pilot studies, assay validation, dose-response curve establishment, and early-stage exploratory research protocols investigating mitochondrial-to-nuclear retrograde signaling, AMPK pathway activation, and metabolic regulation. The 10 mg format provides the identical 16-amino acid mitochondrial-derived peptide—with the full biological activity characterized in the seminal publications from the Cohen laboratory (PMID: 25738459)—at a quantity optimized for efficient experimental design and minimal material waste during protocol development.
+MOTS-c 10 mg is the entry-level research configuration in HKPEPTIDE WORLDWIDE's detailed MOTS-c product line. This dosage is specifically designed for pilot studies, assay validation, dose-response curve establishment, and early-stage exploratory research protocols investigating mitochondrial-to-nuclear retrograde signaling, AMPK pathway activation, and metabolic regulation. The 10 mg format provides the identical 16-amino acid mitochondrial-derived peptide—with the full biological activity characterized in the seminal publications from the Cohen laboratory (PMID: 25738459)—at a quantity optimized for efficient experimental design and minimal material waste during protocol development.
 
 | Parameter | Specification |
 |---|---|

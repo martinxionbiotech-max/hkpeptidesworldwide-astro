@@ -33,7 +33,7 @@ Thymosin Alpha-1 5 mg Research Peptide USA Overview of Thymosin Alpha-1 5 mg Thy
 
 ### Structural Identity & Pharmacological Classification
 
-THYMOSIN-ALPHA-1 (Immunomodulatory Peptide) is supplied as a 5 mg research-grade lyophilized powder for controlled laboratory investigation. CAS: 62304-98-7. The molecular architecture — H-Ac-Ser-Asp-Ala-Ala-Val-Asp-Thr-Ser-Ser-Glu-Ile-Thr-Thr-Lys-Asp-Leu-Lys-Glu-Lys-Lys-Glu-Val-Val-Glu-Glu-Ala-Glu-Asn-OH — confers specific structural features that determine receptor binding kinetics, metabolic stability, and biological activity profiles relevant to preclinical research applications. Each batch is synthesized under strictly controlled solid-phase peptide synthesis (SPPS) conditions using Fmoc chemistry, purified via preparative reverse-phase HPLC, and verified through comprehensive analytical characterization including high-resolution mass spectrometry and amino acid analysis.
+THYMOSIN-ALPHA-1 (Immunomodulatory Peptide) is supplied as a 5 mg research-grade lyophilized powder for controlled laboratory investigation. CAS: 62304-98-7. The molecular architecture — H-Ac-Ser-Asp-Ala-Ala-Val-Asp-Thr-Ser-Ser-Glu-Ile-Thr-Thr-Lys-Asp-Leu-Lys-Glu-Lys-Lys-Glu-Val-Val-Glu-Glu-Ala-Glu-Asn-OH — confers specific structural features that determine receptor binding kinetics, metabolic stability, and biological activity profiles relevant to preclinical research applications. Each batch is synthesized under strictly controlled solid-phase peptide synthesis (SPPS) conditions using Fmoc chemistry, purified via preparative reverse-phase HPLC, and verified through detailed analytical characterisation including high-resolution mass spectrometry and amino acid analysis.
 
 ### Primary Mechanism of Action
 

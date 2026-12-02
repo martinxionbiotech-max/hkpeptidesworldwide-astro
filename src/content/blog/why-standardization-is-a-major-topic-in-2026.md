@@ -92,7 +92,7 @@ Two external forces are accelerating standardization:
 - Lot-specific, not catalog-generic, COAs
 - Purity thresholds tied to application: ≥95% for biochemical work, ≥98% for cellular assays, ≥99% for structural biology
 
-For detailed guidance on interpreting peptide COAs, see our [comprehensive COA guide](/blog/coa-tested-peptides/).
+For detailed guidance on interpreting peptide COAs, see our [full COA guide](/blog/coa-tested-peptides/).
 
 ### 2. Peptide Quantitation
 
@@ -238,4 +238,4 @@ Suppliers are critical partners in the standardization ecosystem. They provide t
 
 ---
 
-*© 2026 HKPEPTIDE WORLDWIDE. Standardization is an ongoing process, and the recommendations in this article reflect current best evidence as of August 2026. Researchers should consult the latest guidelines from relevant professional societies and funding agencies. All HKPEPTIDE WORLDWIDE products are for laboratory research use only.*
+*© 2026 HKPEPTIDE WORLDWIDE. Standardization is an ongoing process, and the recommendations in this guide reflect current best evidence as of August 2026. Researchers should consult the latest guidelines from relevant professional societies and funding agencies. All HKPEPTIDE WORLDWIDE products are for laboratory research use only.*

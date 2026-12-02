@@ -33,7 +33,7 @@ Thymalin 10 mg Research Peptide USA Overview of Thymalin 10 mg Thymalin 10 mg is
 
 ### Structural Identity & Pharmacological Classification
 
-THYMALIN (Thymic Peptide) is supplied as a 10 mg research-grade lyophilized powder for controlled laboratory investigation. CAS: N/A. The molecular architecture — H-Glu-Ala-Lys-Ser-Gln-Gly-Gly-Ser-Asn-OH — confers specific structural features that determine receptor binding kinetics, metabolic stability, and biological activity profiles relevant to preclinical research applications. Each batch is synthesized under strictly controlled solid-phase peptide synthesis (SPPS) conditions using Fmoc chemistry, purified via preparative reverse-phase HPLC, and verified through comprehensive analytical characterization including high-resolution mass spectrometry and amino acid analysis.
+THYMALIN (Thymic Peptide) is supplied as a 10 mg research-grade lyophilized powder for controlled laboratory investigation. CAS: N/A. The molecular architecture — H-Glu-Ala-Lys-Ser-Gln-Gly-Gly-Ser-Asn-OH — confers specific structural features that determine receptor binding kinetics, metabolic stability, and biological activity profiles relevant to preclinical research applications. Each batch is synthesized under strictly controlled solid-phase peptide synthesis (SPPS) conditions using Fmoc chemistry, purified via preparative reverse-phase HPLC, and verified through detailed analytical characterisation including high-resolution mass spectrometry and amino acid analysis.
 
 ### Primary Mechanism of Action
 

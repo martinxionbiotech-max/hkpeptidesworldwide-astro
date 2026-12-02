@@ -73,7 +73,7 @@ Compared to genetic approaches (knockout/transgenic models) or small-molecule in
 - **Pathway specificity**: Engineered peptide analogs can isolate specific receptor subtypes or signaling branches
 - **Combinatorial studies**: Multiple peptides can be used simultaneously to investigate signaling crosstalk
 
-For an overview of peptide fundamentals and applications across research disciplines, see our [comprehensive guide to research peptides](/blog/research-peptides-guide/).
+For an overview of peptide fundamentals and applications across research disciplines, see our [practical guide to research peptides](/blog/research-peptides-guide/).
 
 ## Key Peptide Compounds in Muscle Development Research
 
@@ -122,7 +122,7 @@ Insulin-like Growth Factor-1 (IGF-1) is a 70-amino-acid polypeptide with approxi
 
 #### Clinical and Translational Significance
 
-A 2024 systematic review and meta-analysis in the *Journal of Cachexia, Sarcopenia and Muscle* examined 47 preclinical studies of IGF-1 in muscle wasting models and found consistent preservation of lean mass and myofiber cross-sectional area across diverse atrophy models. However, the review noted substantial heterogeneity in dosing protocols and outcome measures, underscoring the need for standardization—a topic explored further in our article on [research protocol standardization in 2026](/blog/why-standardization-is-a-major-topic-in-2026/).
+A 2024 systematic review and meta-analysis in the *Journal of Cachexia, Sarcopenia and Muscle* examined 47 preclinical studies of IGF-1 in muscle wasting models and found consistent preservation of lean mass and myofiber cross-sectional area across diverse atrophy models. But the review noted substantial heterogeneity in dosing protocols and outcome measures, underscoring the need for standardization—a topic explored further in our article on [research protocol standardization in 2026](/blog/why-standardization-is-a-major-topic-in-2026/).
 
 ### CJC-1295: Probing the Growth Hormone Axis
 
@@ -204,7 +204,7 @@ Single-cell RNA sequencing (scRNA-seq) and spatial transcriptomics are transform
 
 ### Proteomics and Phosphoproteomics
 
-Mass spectrometry-based proteomics enables comprehensive characterization of peptide-induced signaling networks. Phosphoproteomic analyses can identify kinase substrates and signaling nodes activated downstream of peptide-receptor engagement, providing systems-level insights into mechanism of action.
+Mass spectrometry-based proteomics enables characterisation of peptide-induced signaling networks. Phosphoproteomic analyses can identify kinase substrates and signaling nodes activated downstream of peptide-receptor engagement, providing systems-level insights into mechanism of action.
 
 ### Organoid and Engineered Muscle Models
 
@@ -244,7 +244,7 @@ We collaborate with academic institutions, contract research organizations, and 
 ## Explore Related Resources
 
 ### Pillar Resource
-- [Muscle Growth Peptide Research — Pillar Guide](/blog/why-muscle-growth-peptide-research-is-expanding/) — Comprehensive reference for peptide research standards, quality verification, and best practices.
+- [Muscle Growth Peptide Research — Pillar Guide](/blog/why-muscle-growth-peptide-research-is-expanding/) — Reference for peptide research standards, quality verification, and best practices.
 
 ### Related Research Products
 - [Bpc 157 5 Mg Body Protection Research Peptide Usa](/products/bpc-157-5-mg-body-protection-research-peptide-usa/) — Research-grade peptide for laboratory investigation.

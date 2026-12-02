@@ -44,7 +44,7 @@ jsonLd:
         name: "Why are three dosage configurations (100 mg, 500 mg, 1000 mg) offered?"
         acceptedAnswer:
           "@type": "Answer"
-          text: "The 100 mg configuration is optimal for pilot studies, enzyme assay development, and cell culture dose-response experiments. The 500 mg configuration supports extended protocols, multi-arm study designs, and combination pharmacology experiments. The 1000 mg configuration is reserved for comprehensive longitudinal research programs, large-scale enzymatic assays, and institutional core facility supply."
+          text: "The 100 mg configuration is optimal for pilot studies, enzyme assay development, and cell culture dose-response experiments. The 500 mg configuration supports extended protocols, multi-arm study designs, and combination pharmacology experiments. The 1000 mg configuration is reserved for detailed longitudinal research programs, large-scale enzymatic assays, and institutional core facility supply."
       - "@type": "Question"
         name: "Is NAD+ orally bioavailable in research models?"
         acceptedAnswer:
@@ -218,7 +218,7 @@ These ratios serve as identity and purity markers. The A₂₅₀/A₂₆₀ rat
 
 **Q: Can NAD+ cross the cell membrane in cell culture experiments?**
 
-NAD+ is a charged dinucleotide with poor membrane permeability. However, certain cell types express connexin 43 hemichannels and P2X7 purinergic receptors that permit NAD+ influx; others possess CD73 and other ectonucleotidases that degrade extracellular NAD+ to nicotinamide mononucleotide (NMN) and nicotinamide riboside (NR), which then enter via specific transporters. For reliable intracellular NAD+ augmentation in cell culture, nicotinamide riboside (NR) or nicotinamide mononucleotide (NMN) is preferred. NAD+ itself is optimal for cell-free enzyme assays and short-term experiments where extracellular effects are being investigated.
+NAD+ is a charged dinucleotide with poor membrane permeability. But certain cell types express connexin 43 hemichannels and P2X7 purinergic receptors that permit NAD+ influx; others possess CD73 and other ectonucleotidases that degrade extracellular NAD+ to nicotinamide mononucleotide (NMN) and nicotinamide riboside (NR), which then enter via specific transporters. For reliable intracellular NAD+ augmentation in cell culture, nicotinamide riboside (NR) or nicotinamide mononucleotide (NMN) is preferred. NAD+ itself is optimal for cell-free enzyme assays and short-term experiments where extracellular effects are being investigated.
 
 **Q: How should NAD+ be quantified in biological samples?**
 
@@ -229,7 +229,7 @@ The enzyme cycling assay remains the gold standard: alcohol dehydrogenase (ADH) 
 ## 9. References & Further Reading
 
 - Harden A, Young WJ. The alcoholic ferment of yeast-juice. Proc R Soc Lond B. 1906. (The discovery of NAD+ as a cofactor — the foundational paper)
-- Imai S, Guarente L. NAD+ and sirtuins in aging and disease. Trends Cell Biol. 2014. (Comprehensive review of NAD+ biology — PMID: 24786309)
+- Imai S, Guarente L. NAD+ and sirtuins in aging and disease. Trends Cell Biol. 2014. (Detailed review of NAD+ biology — PMID: 24786309)
 - Verdin E. NAD⁺ in aging, metabolism, and neurodegeneration. Science. 2015. (Authoritative review — PMID: 26658957)
 - Camacho-Pereira J, et al. CD38 dictates age-related NAD decline and mitochondrial dysfunction through a SIRT3-dependent mechanism. Cell Metab. 2016. (PMID: 27304511)
 - Batch-specific Certificate of Analysis (COA) with every order

@@ -72,7 +72,7 @@ While the peptide-protein boundary is conventionally drawn at approximately 50 a
 | Characterization | HPLC, MS, NMR | SDS-PAGE, SEC, crystallography |
 | Immunogenicity | Generally low | Often significant |
 
-This position between small molecules and biologics is precisely what makes peptides so versatile as research tools, as explored in our [comprehensive research peptides guide](/blog/research-peptides-guide/).
+This position between small molecules and biologics is precisely what makes peptides so versatile as research tools, as explored in our [research peptides guide](/blog/research-peptides-guide/).
 
 ## Synthesis Advances Driving Peptide Research
 
@@ -211,7 +211,7 @@ While SPPS is efficient at research scale, manufacturing-scale peptide productio
 
 As peptide research becomes more sophisticated, quality and documentation standards continue to evolve. Researchers are increasingly expected to demonstrate:
 
-- Comprehensive analytical characterization (HPLC, MS, amino acid analysis)
+- detailed analytical characterisation (HPLC, MS, amino acid analysis)
 - Stability data under relevant experimental conditions
 - Batch-to-batch consistency documentation
 - Adherence to evolving guidelines from organizations such as the United States Pharmacopeia (USP) and the International Council for Harmonisation (ICH)
@@ -260,7 +260,7 @@ We collaborate with academic institutions, contract research organizations, and 
 ## Explore Related Resources
 
 ### Pillar Resource
-- [Complete Research Peptides Guide — Pillar Resource](/blog/research-peptides-guide/) — Comprehensive reference for peptide research standards, quality verification, and best practices.
+- [Complete Research Peptides Guide — Pillar Resource](/blog/research-peptides-guide/) — Reference for peptide research standards, quality verification, and best practices.
 
 ### Related Research Products
 - [GHK-Cu 100mg Research Compound](/products/ghk-cu-100-mg-copper-peptide-research-compound-usa/) — High-purity copper peptide for dermatological research.

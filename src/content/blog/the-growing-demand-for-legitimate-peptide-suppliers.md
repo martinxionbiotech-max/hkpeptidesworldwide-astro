@@ -306,7 +306,7 @@ We collaborate with academic institutions, contract research organizations, and 
 ## Explore Related Resources
 
 ### Pillar Resource
-- [COA Tested Peptides — Pillar Guide](/blog/coa-tested-peptides/) — Comprehensive reference for peptide research standards, quality verification, and best practices.
+- [COA Tested Peptides — Pillar Guide](/blog/coa-tested-peptides/) — Reference for peptide research standards, quality verification, and best practices.
 
 ### Related Research Products
 - [GHK-Cu 100mg Research Compound](/products/ghk-cu-100-mg-copper-peptide-research-compound-usa/) — High-purity copper peptide for dermatological research.

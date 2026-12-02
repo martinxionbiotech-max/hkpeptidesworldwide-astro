@@ -86,7 +86,7 @@ document_id: "HKPW-semaglutide-5-mg-research-peptide-usa-v1.0"
 
 ## 1. Product Identity & Specifications
 
-Semaglutide 5 mg is the entry-level research configuration in HKPEPTIDE WORLDWIDE's comprehensive Semaglutide product line. This dosage is specifically designed for pilot studies, receptor-binding assays, dose-response curve establishment, and early-stage exploratory research protocols where minimal peptide consumption is essential for cost efficiency and experimental precision. The 5 mg format delivers the identical molecular entity—full-length Semaglutide with the critical C18 diacid fatty acid acylation at Lys²⁶—that has been extensively characterized in the peer-reviewed literature (PMID: 30593786).
+Semaglutide 5 mg is the entry-level research configuration in HKPEPTIDE WORLDWIDE's detailed Semaglutide product line. This dosage is specifically designed for pilot studies, receptor-binding assays, dose-response curve establishment, and early-stage exploratory research protocols where minimal peptide consumption is essential for cost efficiency and experimental precision. The 5 mg format delivers the identical molecular entity—full-length Semaglutide with the critical C18 diacid fatty acid acylation at Lys²⁶—that has been extensively characterized in the peer-reviewed literature (PMID: 30593786).
 
 | Parameter | Specification |
 |---|---|

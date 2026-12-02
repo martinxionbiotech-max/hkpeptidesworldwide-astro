@@ -198,7 +198,7 @@ A defining and mechanistically significant characteristic of AOD9604 is its inab
 
 ### 5. What purity level is verified for AOD9604 5 mg?
 
-HKPEPTIDE WORLDWIDE supplies AOD9604 5 mg at ≥98% purity as verified by reverse-phase HPLC analysis using a C18 column with UV detection at 214 nm. Peptide identity and molecular weight are confirmed by electrospray ionization time-of-flight mass spectrometry (ESI-TOF MS) with the expected monoisotopic ⁺ ion at m/z 1814.89 (±1.0 Da). Each batch includes a comprehensive Certificate of Analysis (CoA) documenting HPLC chromatogram, mass spectrum, peptide content (net peptide analysis), amino acid composition, residual trifluoroacetic acid (TFA), Karl Fischer water content, and LAL endotoxin level. Researchers may request batch-specific CoA documentation for regulatory compliance or publication support.
+HKPEPTIDE WORLDWIDE supplies AOD9604 5 mg at ≥98% purity as verified by reverse-phase HPLC analysis using a C18 column with UV detection at 214 nm. Peptide identity and molecular weight are confirmed by electrospray ionization time-of-flight mass spectrometry (ESI-TOF MS) with the expected monoisotopic ⁺ ion at m/z 1814.89 (±1.0 Da). Each batch includes a full Certificate of Analysis (CoA) documenting HPLC chromatogram, mass spectrum, peptide content (net peptide analysis), amino acid composition, residual trifluoroacetic acid (TFA), Karl Fischer water content, and LAL endotoxin level. Researchers may request batch-specific CoA documentation for regulatory compliance or publication support.
 
 ---
 

@@ -94,11 +94,11 @@ AICAR (5-Aminoimidazole-4-carboxamide ribonucleotide) 50 mg is the high-quantity
 
 ### The AMPK Signaling Axis: A Central Regulator of Cellular Energy Homeostasis
 
-AMP-activated protein kinase (AMPK) has emerged as one of the most intensively studied signaling kinases in eukaryotic biology, functioning as the principal sensor and regulator of cellular energy status. In response to metabolic stressors that elevate the AMP:ATP ratio — including nutrient deprivation, hypoxia, ischemia, and muscular contraction — AMPK orchestrates a comprehensive program of catabolic activation and anabolic suppression to restore energy balance. This central role has positioned AMPK as a therapeutic target of immense interest across metabolic disease, oncology, cardiovascular medicine, and aging research (Hardie, 2007; Steinberg & Kemp, 2009).
+AMP-activated protein kinase (AMPK) has emerged as one of the most intensively studied signaling kinases in eukaryotic biology, functioning as the principal sensor and regulator of cellular energy status. In response to metabolic stressors that elevate the AMP:ATP ratio — including nutrient deprivation, hypoxia, ischemia, and muscular contraction — AMPK orchestrates a detailed program of catabolic activation and anabolic suppression to restore energy balance. This central role has positioned AMPK as a therapeutic target of immense interest across metabolic disease, oncology, cardiovascular medicine, and aging research (Hardie, 2007; Steinberg & Kemp, 2009).
 
 ### AICAR as a Pharmacological Probe: From Cardioprotection Agent to Metabolic Research Tool
 
-The scientific trajectory of AICAR represents a compelling case study in drug repurposing within research tool development. Originally advanced to Phase III clinical trials by Gensia Pharmaceuticals (subsequently acquired by Schering-Plough) as "Acadesine" for the prevention of myocardial ischemia-reperfusion injury during coronary artery bypass grafting (CABG) surgery, the compound demonstrated mixed efficacy outcomes that ultimately precluded regulatory approval (Mangano et al., 1997; Newman et al., 1997). However, concurrent basic science investigations by D. Grahame Hardie's laboratory at the University of Dundee revealed that AICAR's mechanism of action — intracellular phosphorylation to the AMP-mimetic ZMP — provided a uniquely tractable method for pharmacological AMPK activation in intact cellular systems (Corton et al., 1995).
+The scientific trajectory of AICAR represents a compelling case study in drug repurposing within research tool development. Originally advanced to Phase III clinical trials by Gensia Pharmaceuticals (subsequently acquired by Schering-Plough) as "Acadesine" for the prevention of myocardial ischemia-reperfusion injury during coronary artery bypass grafting (CABG) surgery, the compound demonstrated mixed efficacy outcomes that ultimately precluded regulatory approval (Mangano et al., 1997; Newman et al., 1997). But concurrent basic science investigations by D. Grahame Hardie's laboratory at the University of Dundee revealed that AICAR's mechanism of action — intracellular phosphorylation to the AMP-mimetic ZMP — provided a uniquely tractable method for pharmacological AMPK activation in intact cellular systems (Corton et al., 1995).
 
 ### The Exercise Mimetic Concept and Beyond
 
@@ -132,7 +132,7 @@ Emerging evidence from the past decade indicates that chronic AMPK activation by
 
 ## Research Applications
 
-The AICAR 50 mg format supports a comprehensive range of biomedical research applications, including:
+The AICAR 50 mg format supports a detailed range of biomedical research applications, including:
 
 - **Extended In-Vivo Metabolic Phenotyping**: Chronic AICAR administration protocols in rodent models (0.25–0.5 g/kg/day IP) for assessment of glucose tolerance, insulin sensitivity (hyperinsulinemic-euglycemic clamp), body composition (DEXA/MRI), and energy expenditure (indirect calorimetry). The 50 mg vial provides sufficient material for multi-week intervention studies.
 
@@ -181,7 +181,7 @@ HKPEPTIDE WORLDWIDE maintains rigorous quality management for every batch of AIC
 
 ### 1. What is the difference between AICAR 5 mg and AICAR 50 mg formats?
 
-The AICAR 50 mg vial contains ten times the lyophilized compound mass of the 5 mg format, providing tenfold greater experimental capacity. This format is specifically intended for laboratories conducting high-throughput screening campaigns in 96- or 384-well platforms, extended chronic in-vivo administration protocols in rodent models, or large-volume cell culture experiments requiring multiple independent biological replicates. Both formats are manufactured under identical quality management systems and meet the same ≥98% purity specification. Researchers with modest in-vitro requirements may find the 5 mg format more economical, while those executing comprehensive experimental programs benefit from the 50 mg configuration.
+The AICAR 50 mg vial contains ten times the lyophilized compound mass of the 5 mg format, providing tenfold greater experimental capacity. This format is specifically intended for laboratories conducting high-throughput screening campaigns in 96- or 384-well platforms, extended chronic in-vivo administration protocols in rodent models, or large-volume cell culture experiments requiring multiple independent biological replicates. Both formats are manufactured under identical quality management systems and meet the same ≥98% purity specification. Researchers with modest in-vitro requirements may find the 5 mg format more economical, while those executing experimental programs benefit from the 50 mg configuration.
 
 ### 2. How many in-vivo rodent experiments can the AICAR 50 mg format support?
 

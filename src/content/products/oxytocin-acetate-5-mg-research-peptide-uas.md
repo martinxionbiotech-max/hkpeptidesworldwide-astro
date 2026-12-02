@@ -128,7 +128,7 @@ A final question is whether the supplier can provide a bridging certificate when
 
 **Reasoning:** The larger fill reduces preparation overhead and batch bridging costs, and it provides enough material to qualify a lot and run the first plates from the same vial. Those advantages disappear if the stock is prepared from nominal mass, if the vial is opened repeatedly without a moisture-control plan, or if the COA cannot be tied to the lot. The 5 mg format rewards laboratories that already have a written preparation and inventory system; it punishes improvisation at a larger scale.
 
-**Disclosure:** HKPEPTIDE WORLDWIDE supplies the 5 mg oxytocin acetate format described here. The views in this article are based on published stability and analytical literature and on the documentation practices outlined above; no independent laboratory trial was commissioned for this page.
+**Disclosure:** HKPEPTIDE WORLDWIDE supplies the 5 mg oxytocin acetate format described here. The views in this guide are based on published stability and analytical literature and on the documentation practices outlined above; no independent laboratory trial was commissioned for this page.
 
 ## Frequently Asked Questions
 

@@ -35,7 +35,7 @@ jsonLd:
         name: "What is the primary use case for Semaglutide 30 mg in research?"
         acceptedAnswer:
           "@type": "Answer"
-          text: "Semaglutide 30 mg is designed for multi-arm experimental protocols requiring comprehensive signaling analysis, chronic exposure studies, and multi-endpoint comparisons across multiple cell lines from a single consistent batch of peptide."
+          text: "Semaglutide 30 mg is designed for multi-arm experimental protocols requiring detailed signaling analysis, chronic exposure studies, and multi-endpoint comparisons across multiple cell lines from a single consistent batch of peptide."
       - "@type": "Question"
         name: "How does Semaglutide 30 mg support chronic exposure studies?"
         acceptedAnswer:
@@ -86,7 +86,7 @@ document_id: "HKPW-semaglutide-30-mg-research-grade-glp-1-peptide-v1.0"
 
 ## 1. Product Identity & Specifications
 
-Semaglutide 30 mg is the multi-arm research configuration designed for laboratories executing complex experimental designs that span multiple cell lines, treatment conditions, time points, and analytical endpoints—all within a single consistent batch of peptide. This format eliminates inter-vial variability that can confound the interpretation of large-scale studies, while providing the economies of scale that make comprehensive metabolic research programs both scientifically rigorous and fiscally sustainable. The 30 mg vial is the preferred configuration for chronic exposure studies, receptor desensitization time courses, and multi-investigator collaborative projects.
+Semaglutide 30 mg is the multi-arm research configuration designed for laboratories executing complex experimental designs that span multiple cell lines, treatment conditions, time points, and analytical endpoints—all within a single consistent batch of peptide. This format eliminates inter-vial variability that can confound the interpretation of large-scale studies, while providing the economies of scale that make metabolic research programs both scientifically rigorous and fiscally sustainable. The 30 mg vial is the preferred configuration for chronic exposure studies, receptor desensitization time courses, and multi-investigator collaborative projects.
 
 | Parameter | Specification |
 |---|---|
@@ -219,7 +219,7 @@ Semaglutide's extensive preclinical and clinical evidence base—spanning >20 ye
 ## 9. Frequently Asked Questions
 
 ### Q1: How many experiments can I run with a single 30 mg vial of Semaglutide?
-A single 30 mg vial reconstituted at 1 mM (7.29 mL total volume) provides 7.29 μmol of peptide. For a typical chronic exposure study treating cells at 100 nM in 2 mL media per well, this supports >36,000 well-treatments. In practice, a 30 mg vial can support a comprehensive multi-cell-line, multi-endpoint study with:
+A single 30 mg vial reconstituted at 1 mM (7.29 mL total volume) provides 7.29 μmol of peptide. For a typical chronic exposure study treating cells at 100 nM in 2 mL media per well, this supports >36,000 well-treatments. In practice, a 30 mg vial can support a multi-cell-line, multi-endpoint study with:
 - 4 cell lines × 3 concentrations × 4 time points × n=3 biological replicates (144 treatments) for Western blot
 - 4 cell lines × 3 concentrations × qPCR array (48 RNA extractions)
 - 3 cell lines × full Seahorse XF assay (36 wells × 2 plates)
@@ -231,7 +231,7 @@ Reconstituted Semaglutide 30 mg aliquoted into single-use volumes (e.g., 50 μL 
 Semaglutide's amphipathic nature (hydrophilic peptide core + lipophilic C18 chain) promotes non-specific adsorption to polypropylene and polystyrene surfaces, particularly at low concentrations (<10 nM). Mitigation strategies include: (1) siliconizing glassware or using low-protein-binding plates/tubes; (2) adding 0.01-0.1% BSA or 0.05% Tween-20 to assay buffers as a carrier; (3) pre-coating containers with concentrated peptide solution followed by aspiration (saturating binding sites). The 30 mg format provides sufficient material to accommodate the concentration verification steps recommended for low-concentration experiments.
 
 ### Q4: Does Semaglutide have off-target effects at suprapharmacological concentrations?
-At concentrations exceeding 1 μM, Semaglutide may exhibit weak partial agonism at the glucagon receptor (GCGR) and GLP-2 receptor due to sequence homology among class B GPCRs. However, these effects are >1000-fold weaker than GLP-1R activity. Researchers using high concentrations for mechanistic studies (>100 nM) should include GLP-1R antagonist controls (exendin-9-39 at 1 μM) to confirm GLP-1R specificity of observed effects.
+At concentrations exceeding 1 μM, Semaglutide may exhibit weak partial agonism at the glucagon receptor (GCGR) and GLP-2 receptor due to sequence homology among class B GPCRs. But these effects are >1000-fold weaker than GLP-1R activity. Researchers using high concentrations for mechanistic studies (>100 nM) should include GLP-1R antagonist controls (exendin-9-39 at 1 μM) to confirm GLP-1R specificity of observed effects.
 
 ### Q5: What is the recommended approach for multi-investigator sharing of a 30 mg vial?
 For multi-investigator core facilities, we recommend: (1) reconstitute the entire 30 mg vial in sterile DMSO to a 10 mM stock (729 μL); (2) aliquot into 20 × 36.5 μL single-use aliquots in sterile, low-protein-binding microcentrifuge tubes under aseptic conditions; (3) store at -80°C with desiccant; (4) distribute to individual investigators with batch-specific CoA documentation; (5) maintain a usage log to track consumption and ensure consistent treatment across experiments.

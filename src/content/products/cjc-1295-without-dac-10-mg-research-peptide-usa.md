@@ -15,7 +15,7 @@ jsonLd:
     "@context": "https://schema.org"
     "@type": "Product"
     name: "CJC-1295 Without DAC 10 mg Research Peptide USA"
-    description: "Research-grade CJC-1295 Without DAC 10 mg, ≥99% HPLC purity. Maximum-quantity short-acting GHRH analogue for extended protocols, multi-arm experimental designs, and comprehensive GH secretion studies. Lyophilized powder."
+    description: "Research-grade CJC-1295 Without DAC 10 mg, ≥99% HPLC purity. Maximum-quantity short-acting GHRH analogue for extended protocols, multi-arm experimental designs, and detailed GH secretion studies. Lyophilized powder."
     sku: "HKPW-CJC-NODAC-10MG"
     brand:
       "@type": "Brand"
@@ -35,7 +35,7 @@ jsonLd:
         name: "What is CJC-1295 Without DAC 10 mg used for in research?"
         acceptedAnswer:
           "@type": "Answer"
-          text: "CJC-1295 Without DAC 10 mg is used for extended laboratory research protocols including multi-arm dose-response studies, comprehensive GH pulsatility modeling, large-scale somatotroph signaling analyses, and longitudinal in vitro perfusion experiments. The 10 mg format supports high-volume research laboratories and multi-investigator experimental designs."
+          text: "CJC-1295 Without DAC 10 mg is used for extended laboratory research protocols including multi-arm dose-response studies, detailed GH pulsatility modeling, large-scale somatotroph signaling analyses, and longitudinal in vitro perfusion experiments. The 10 mg format supports high-volume research laboratories and multi-investigator experimental designs."
       - "@type": "Question"
         name: "What is the purity of CJC-1295 Without DAC 10 mg?"
         acceptedAnswer:
@@ -86,7 +86,7 @@ document_id: "HKPW-cjc-1295-without-dac-10-mg-research-peptide-usa-v1.0"
 
 ## 1. Product Identity & Specifications
 
-CJC-1295 Without DAC 10 mg is the maximum-quantity research configuration in HKPEPTIDE WORLDWIDE's CJC-1295 Without DAC product line. Engineered for high-volume research laboratories, multi-investigator collaborations, and comprehensive experimental protocols requiring extended material availability, the 10 mg format provides the largest single-vial quantity of this rigorously characterized short-acting GHRH analogue. It is the definitive choice for laboratories conducting large-scale somatotroph signaling studies, systematic pulse-frequency-response matrices, longitudinal perfusion experiments, and protocols that demand replicate measurements across numerous experimental conditions.
+CJC-1295 Without DAC 10 mg is the maximum-quantity research configuration in HKPEPTIDE WORLDWIDE's CJC-1295 Without DAC product line. Engineered for high-volume research laboratories, multi-investigator collaborations, and experimental protocols requiring extended material availability, the 10 mg format provides the largest single-vial quantity of this rigorously characterized short-acting GHRH analogue. It is the definitive choice for laboratories conducting large-scale somatotroph signaling studies, systematic pulse-frequency-response matrices, longitudinal perfusion experiments, and protocols that demand replicate measurements across numerous experimental conditions.
 
 | Parameter | Specification |
 |---|---|
@@ -117,7 +117,7 @@ Native GRF(1-29)-NH₂ suffered from two critical limitations: susceptibility to
 
 The critical bifurcation in the CJC-1295 family arises from the presence or absence of the Drug Affinity Complex (DAC) moiety. CJC-1295 **Without DAC** is the unmodified tetra-substituted GRF(1-29) core — a short-acting GHRH receptor agonist with a plasma half-life of approximately 30 minutes. This rapid clearance profile makes it the preferred research tool for modeling physiological pulsatile GH secretion patterns, investigating GHRH receptor desensitization kinetics, and studying the temporal dynamics of somatotroph signaling without the confounding influence of sustained receptor occupancy. In contrast, CJC-1295 **With DAC** incorporates a maleimidopropionic acid linker conjugated to a reactive thiol group at Lys²⁰, enabling covalent, irreversible binding to serum albumin, extending the half-life to approximately 8 days (PMID: 16984234).
 
-For the research community, CJC-1295 Without DAC serves as an essential reference standard — the "clean" comparator compound for discriminating between receptor-level pharmacological effects and pharmacokinetic effects mediated by the DAC modification. The 10 mg format enables the most ambitious experimental designs: comprehensive pulse-frequency-response matrices crossing 4-6 pulse frequencies with 3-5 amplitude levels, systematic structure-activity relationship comparisons across a panel of GHRH analogues, and longitudinal protocols spanning weeks of repeated perifusion experiments from a single well-characterized stock.
+For the research community, CJC-1295 Without DAC serves as an essential reference standard — the "clean" comparator compound for discriminating between receptor-level pharmacological effects and pharmacokinetic effects mediated by the DAC modification. The 10 mg format enables the most ambitious experimental designs: detailed pulse-frequency-response matrices crossing 4-6 pulse frequencies with 3-5 amplitude levels, systematic structure-activity relationship comparisons across a panel of GHRH analogues, and longitudinal protocols spanning weeks of repeated perifusion experiments from a single well-characterized stock.
 
 ---
 
@@ -135,7 +135,7 @@ In parallel with the cAMP-PKA-CREB axis, GHRH-R activation opens voltage-gated L
 
 ### 3.3 GH Pulse Amplitude and Frequency Encoding
 
-The short ~30-minute half-life of CJC-1295 Without DAC is a feature rather than a limitation. Native hypothalamic GHRH is released in discrete pulses approximately every 3-4 hours, with each pulse lasting only minutes before the peptide is cleared. The 10 mg format provides sufficient material for the most comprehensive pulse-encoding studies, enabling systematic exploration of the full amplitude × frequency response surface. These experiments — which may require 20-30 perifusion runs at varying pulse parameters — are essential for understanding how the somatotroph axis decodes the GHRH temporal signal, a phenomenon critical for normal growth, metabolism, and tissue repair that is fundamentally lost with sustained-receptor-occupancy compounds (PMID: 11250971).
+The short ~30-minute half-life of CJC-1295 Without DAC is a feature rather than a limitation. Native hypothalamic GHRH is released in discrete pulses approximately every 3-4 hours, with each pulse lasting only minutes before the peptide is cleared. The 10 mg format provides sufficient material for the most detailed pulse-encoding studies, enabling systematic exploration of the full amplitude × frequency response surface. These experiments — which may require 20-30 perifusion runs at varying pulse parameters — are essential for understanding how the somatotroph axis decodes the GHRH temporal signal, a phenomenon critical for normal growth, metabolism, and tissue repair that is fundamentally lost with sustained-receptor-occupancy compounds (PMID: 11250971).
 
 ### 3.4 Receptor Desensitization and Internalization
 
@@ -147,11 +147,11 @@ Prolonged GHRH-R activation produces receptor desensitization through GRK-mediat
 
 The 10 mg CJC-1295 Without DAC configuration is ideally suited for:
 
-- **Comprehensive Pulse-Frequency-Response Matrices:** Systematic mapping of GH secretory output across a 4×5 or larger pulse frequency × amplitude experimental grid using automated perifusion systems
+- **Detailed Pulse-Frequency-Response Matrices:** Systematic mapping of GH secretory output across a 4×5 or larger pulse frequency × amplitude experimental grid using automated perifusion systems
 - **Multi-Analogue Comparative Pharmacology:** Parallel, head-to-head comparison of 5-8 GHRH analogues (CJC-1295 Without DAC, With DAC, Sermorelin, Tesamorelin, native GRF, and custom analogues) in identical assay conditions
 - **Longitudinal Perifusion Protocols:** Multi-week experimental series from a single characterized stock solution, ensuring intra-experimental consistency
 - **Signaling Pathway Dissection:** Pharmacological inhibitor studies (PKA inhibitors H-89/KT5720, calcium channel blockers, GPCR kinase inhibitors) requiring multiple treatment arms with adequate replication
-- **GHRH-R/GHS-R1a Synergy Studies:** Comprehensive dose-response matrices quantifying functional cooperativity between GHRH-R and ghrelin receptor signaling pathways
+- **GHRH-R/GHS-R1a Synergy Studies:** full dose-response matrices quantifying functional cooperativity between GHRH-R and ghrelin receptor signaling pathways
 - **High-Throughput Screening Optimization:** Method development and validation for automated GH secretion assays prior to library screening
 
 ---
@@ -182,7 +182,7 @@ Each shipment includes a batch-specific Certificate of Analysis (CoA). Mass spec
 |---|---|---|
 | 2 mg | HKPW-CJC-NODAC-2MG | Pilot studies, binding assays, receptor pharmacology |
 | 5 mg | HKPW-CJC-NODAC-5MG | Dose-response studies, pulse modeling, comparative pharmacology |
-| 10 mg | HKPW-CJC-NODAC-10MG | Extended protocols, multi-arm designs, comprehensive studies |
+| 10 mg | HKPW-CJC-NODAC-10MG | Extended protocols, multi-arm designs, detailed studies |
 
 ---
 
@@ -222,13 +222,13 @@ The difference lies in the Drug Affinity Complex (DAC). CJC-1295 With DAC incorp
 For most in vitro applications, reconstitute in sterile PBS (pH 7.4) or cell culture-grade water. For concentrated stock solutions (1-10 mM), use sterile DMSO. Aliquot and store at -20°C for long-term storage. Avoid repeated freeze-thaw cycles.
 
 ### Q3: Why choose the 10 mg format?
-The 10 mg format is designed for high-volume research laboratories conducting comprehensive, multi-arm experimental protocols. It enables the most ambitious experimental designs — systematic pulse-frequency-response matrices, multi-analogue comparative pharmacology panels, and longitudinal studies spanning weeks — from a single, well-characterized stock.
+The 10 mg format is designed for high-volume research laboratories conducting detailed, multi-arm experimental protocols. It enables the most ambitious experimental designs — systematic pulse-frequency-response matrices, multi-analogue comparative pharmacology panels, and longitudinal studies spanning weeks — from a single, well-characterized stock.
 
 ### Q4: Is a Certificate of Analysis provided?
 Yes. Every shipment includes a batch-specific CoA documenting: HPLC purity (≥99%), mass spectrometry confirmation, peptide content (AAA), TFA content, water content, endotoxin levels, and visual appearance.
 
 ### Q5: Can CJC-1295 Without DAC be used for in vivo research?
-Yes, under appropriate IACUC protocols. Due to the short ~30-minute half-life, in vivo studies typically employ repeated dosing or continuous infusion. Typical rodent doses range from 10-100 μg/kg SC or IV. The 10 mg format provides sufficient material for comprehensive in vivo protocols in small to medium cohort sizes.
+Yes, under appropriate IACUC protocols. Due to the short ~30-minute half-life, in vivo studies typically employ repeated dosing or continuous infusion. Typical rodent doses range from 10-100 μg/kg SC or IV. The 10 mg format provides sufficient material for detailed in vivo protocols in small to medium cohort sizes.
 
 ---
 

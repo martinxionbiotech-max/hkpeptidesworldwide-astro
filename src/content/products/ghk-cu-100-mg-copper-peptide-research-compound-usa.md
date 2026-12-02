@@ -35,7 +35,7 @@ jsonLd:
         name: "What research applications require GHK-Cu 100 mg?"
         acceptedAnswer:
           "@type": "Answer"
-          text: "GHK-Cu 100 mg is optimized for extended ECM research protocols including multi-timepoint collagen synthesis studies, comprehensive gene expression profiling, large-scale angiogenesis assays, multi-arm experimental designs, and long-term in vitro wound healing models. The higher quantity supports longitudinal studies without batch-change variability."
+          text: "GHK-Cu 100 mg is optimized for extended ECM research protocols including multi-timepoint collagen synthesis studies, detailed gene expression profiling, large-scale angiogenesis assays, multi-arm experimental designs, and long-term in vitro wound healing models. The higher quantity supports longitudinal studies without batch-change variability."
       - "@type": "Question"
         name: "What is the purity of GHK-Cu 100 mg?"
         acceptedAnswer:
@@ -86,7 +86,7 @@ document_id: "HKPW-ghk-cu-100-mg-copper-peptide-research-compound-usa-v1.0"
 
 ## 1. Product Identity & Specifications
 
-GHK-Cu 100 mg is the high-quantity research configuration in HKPEPTIDE WORLDWIDE's GHK-Cu product line. This dosage is engineered for extended, multi-arm, and longitudinal experimental protocols investigating copper-dependent cellular signaling, extracellular matrix biology, angiogenesis, and tissue remodeling mechanisms. The 100 mg format provides sufficient material for comprehensive research programs spanning multiple experimental phases while maintaining the lot-to-lot consistency essential for reproducible longitudinal studies. This product delivers the identical GHK-Cu complex—characterized by its signature planar tetradentate Cu²⁺ coordination and deep blue chromophore—that has been the subject of over 50 years of continuous biomedical research (PMID: 4366573).
+GHK-Cu 100 mg is the high-quantity research configuration in HKPEPTIDE WORLDWIDE's GHK-Cu product line. This dosage is engineered for extended, multi-arm, and longitudinal experimental protocols investigating copper-dependent cellular signaling, extracellular matrix biology, angiogenesis, and tissue remodeling mechanisms. The 100 mg format provides sufficient material for research programs spanning multiple experimental phases while maintaining the lot-to-lot consistency essential for reproducible longitudinal studies. This product delivers the identical GHK-Cu complex—characterized by its signature planar tetradentate Cu²⁺ coordination and deep blue chromophore—that has been the subject of over 50 years of continuous biomedical research (PMID: 4366573).
 
 | Parameter | Specification |
 |---|---|
@@ -115,7 +115,7 @@ The biology of GHK-Cu is intimately connected to extracellular matrix dynamics. 
 
 The clinical relevance of GHK-Cu has been demonstrated across multiple research domains. In dermatological research, GHK-Cu has been shown to accelerate wound closure in diabetic, ischemic, and radiation-impaired wound models (PMID: 15661187). In skin aging research, GHK-Cu application to photoaged skin has been reported to increase collagen density, improve dermal architecture, and reduce the appearance of fine lines and wrinkles—effects attributed to its ability to simultaneously stimulate matrix synthesis while suppressing pathological matrix degradation (PMID: 29986537). In hair follicle biology, GHK-Cu has been shown to stimulate dermal papilla cell proliferation, prolong the anagen (growth) phase of the hair cycle, and increase follicular size in ex vivo human scalp models.
 
-For the research community, the 100 mg format provides the material economy necessary for sustained, multi-phase research programs. At typical research concentrations of 10⁻⁹ to 10⁻⁵ M, a single 100 mg vial provides sufficient material for over 30,000 individual assay wells, enabling comprehensive dose-response profiling, multi-timepoint kinetic studies, and parallel investigation of multiple cellular endpoints without the confounding variable of lot-to-lot variability.
+For the research community, the 100 mg format provides the material economy necessary for sustained, multi-phase research programs. At typical research concentrations of 10⁻⁹ to 10⁻⁵ M, a single 100 mg vial provides sufficient material for over 30,000 individual assay wells, enabling full dose-response profiling, multi-timepoint kinetic studies, and parallel investigation of multiple cellular endpoints without the confounding variable of lot-to-lot variability.
 
 ---
 
@@ -154,11 +154,11 @@ The GHK-Cu complex possesses multiple, mechanistically distinct antioxidant acti
 The 100 mg GHK-Cu configuration is ideally suited for:
 
 - **Longitudinal ECM Remodeling Studies:** Multi-timepoint (days 1, 3, 7, 14, 21) quantification of collagen, elastin, and GAG accumulation in fibroblast or keratinocyte cultures
-- **Comprehensive Dose-Response Profiling:** Full 8-point concentration-response curves (10⁻¹⁰–10⁻⁵ M) run in parallel across multiple cell donors or experimental conditions
+- **full dose-Response Profiling:** Full 8-point concentration-response curves (10⁻¹⁰–10⁻⁵ M) run in parallel across multiple cell donors or experimental conditions
 - **Multi-Arm Angiogenesis Research:** Simultaneous evaluation of endothelial proliferation, migration, tube formation, and growth factor secretion in response to GHK-Cu
 - **Large-Scale Gene Expression Studies:** RNA-seq or microarray analysis of the GHK-Cu transcriptome, with sufficient replicates for robust statistical analysis and pathway enrichment
 - **In Vitro Wound Healing Models:** Scratch-wound assays with automated live-cell imaging across multiple treatment conditions and time points
-- **MMP/TIMP Activity Profiling:** Comprehensive multiplex zymography, fluorogenic substrate panels, and western blotting for the full complement of MMPs and TIMPs
+- **MMP/TIMP Activity Profiling:** Detailed multiplex zymography, fluorogenic substrate panels, and western blotting for the full complement of MMPs and TIMPs
 - **Copper Transporter and Chaperone Studies:** Investigation of CTR1, ATP7A, ATOX1, and CCS expression and localization in response to GHK-Cu exposure
 - **Ex Vivo Organ Culture:** Human skin, hair follicle, or corneal organ culture models requiring extended GHK-Cu exposure
 

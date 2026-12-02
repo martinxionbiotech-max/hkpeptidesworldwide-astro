@@ -226,7 +226,7 @@ We collaborate with academic institutions, contract research organizations, and 
 ## Explore Related Resources
 
 ### Pillar Resource
-- [Peptides in Skincare & Weight Loss Research — Pillar Guide](/blog/peptides-in-skincare-and-weight-loss-research/) — Comprehensive reference for peptide research standards, quality verification, and best practices.
+- [Peptides in Skincare & Weight Loss Research — Pillar Guide](/blog/peptides-in-skincare-and-weight-loss-research/) — Reference for peptide research standards, quality verification, and best practices.
 
 ### Related Research Products
 - [Bpc 157 5 Mg Body Protection Research Peptide Usa](/products/bpc-157-5-mg-body-protection-research-peptide-usa/) — Research-grade peptide for laboratory investigation.

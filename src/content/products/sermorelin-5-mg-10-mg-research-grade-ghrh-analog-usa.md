@@ -121,7 +121,7 @@ The native GHRH is a 44-amino acid peptide with an amidated C-terminus (GHRH 1-4
 
 Sermorelin was developed through systematic N-terminal and C-terminal truncation analysis of GHRH. The key findings were: (a) the N-terminal tyrosine (Tyr¹) is essential—deamidated or acetylated Tyr¹ abolishes activity; (b) truncation from the C-terminus to residue 29 retains full receptor potency, but truncation beyond residue 27 causes progressive loss of activity; (c) C-terminal amidation extends half-life without affecting potency; (d) the fragment (1-29)-NH₂ represents the optimal balance of activity and stability. These SAR studies, conducted primarily at the Salk Institute and Tulane University, established Sermorelin as the reference GHRH agonist and led to its FDA approval for diagnostic use in 1997.
 
-For the research community, the 5 mg configuration supports pilot GH secretion experiments, receptor binding assays, and dose-response optimization; the 10 mg configuration supports comprehensive GH axis research, combination studies with somatostatin analogs and GHRPs, and multi-timepoint secretory dynamics analyses.
+For the research community, the 5 mg configuration supports pilot GH secretion experiments, receptor binding assays, and dose-response optimization; the 10 mg configuration supports detailed GH axis research, combination studies with somatostatin analogs and GHRPs, and multi-timepoint secretory dynamics analyses.
 
 ---
 
@@ -229,7 +229,7 @@ At concentrations producing maximal GH release (1-100 nM), Sermorelin does not s
 - Guillemin R, et al. Growth hormone-releasing factor from a human pancreatic tumor that caused acromegaly. Science. 1982. (The GHRH discovery paper — PMID: 6285480)
 - Rivier J, et al. Characterization of a growth hormone-releasing factor from a human pancreatic islet tumor. Nature. 1982. (The Vale laboratory's independent GHRH characterization — PMID: 6289128)
 - Ling N, et al. Isolation, primary structure, and synthesis of human hypothalamic somatocrinin: growth hormone-releasing factor. PNAS. 1984. (Hypothalamic GHRH characterization)
-- Frohman LA, Kineman RD. Growth hormone-releasing hormone: discovery, regulation, and actions. In: Handbook of Physiology, The Endocrine System. 2002. (Comprehensive GHRH review)
+- Frohman LA, Kineman RD. Growth hormone-releasing hormone: discovery, regulation, and actions. In: Handbook of Physiology, The Endocrine System. 2002. (Detailed GHRH review)
 - Batch-specific Certificate of Analysis (COA) with every order
 - Full HPLC chromatogram and ESI-MS spectrum available upon request
 - Technical dossier provided with bulk wholesale orders

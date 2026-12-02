@@ -33,7 +33,7 @@ MK-677 5 mg Research Compound USA Overview of MK-677 5 mg MK-677 ( Ibutamoren ) 
 
 ### Structural Identity & Pharmacological Classification
 
-MK-677 (Ghrelin Receptor Agonist) is supplied as a 5 mg research-grade lyophilized powder for controlled laboratory investigation. CAS: 159634-47-6. The molecular architecture — Ibutamoren mesylate — confers specific structural features that determine receptor binding kinetics, metabolic stability, and biological activity profiles relevant to preclinical research applications. Each batch is synthesized under strictly controlled solid-phase peptide synthesis (SPPS) conditions using Fmoc chemistry, purified via preparative reverse-phase HPLC, and verified through comprehensive analytical characterization including high-resolution mass spectrometry and amino acid analysis.
+MK-677 (Ghrelin Receptor Agonist) is supplied as a 5 mg research-grade lyophilized powder for controlled laboratory investigation. CAS: 159634-47-6. The molecular architecture — Ibutamoren mesylate — confers specific structural features that determine receptor binding kinetics, metabolic stability, and biological activity profiles relevant to preclinical research applications. Each batch is synthesized under strictly controlled solid-phase peptide synthesis (SPPS) conditions using Fmoc chemistry, purified via preparative reverse-phase HPLC, and verified through detailed analytical characterisation including high-resolution mass spectrometry and amino acid analysis.
 
 ### Primary Mechanism of Action
 

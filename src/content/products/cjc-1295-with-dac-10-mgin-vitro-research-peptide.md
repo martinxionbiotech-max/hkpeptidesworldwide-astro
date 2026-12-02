@@ -15,7 +15,7 @@ jsonLd:
     "@context": "https://schema.org"
     "@type": "Product"
     name: "CJC-1295 With DAC 10 mg In-Vitro Research Peptide"
-    description: "Research-grade CJC-1295 With DAC 10 mg, ≥99% HPLC purity. Maximum-quantity long-acting DAC-modified GHRH analogue for comprehensive sustained receptor occupancy studies. CAS 863288-34-0. ~8 day half-life."
+    description: "Research-grade CJC-1295 With DAC 10 mg, ≥99% HPLC purity. Maximum-quantity long-acting DAC-modified GHRH analogue for detailed sustained receptor occupancy studies. CAS 863288-34-0. ~8 day half-life."
     sku: "HKPW-CJC-DAC-10MG"
     brand:
       "@type": "Brand"
@@ -35,7 +35,7 @@ jsonLd:
         name: "What is CJC-1295 With DAC 10 mg used for in research?"
         acceptedAnswer:
           "@type": "Answer"
-          text: "CJC-1295 With DAC 10 mg is used for comprehensive sustained GHRH receptor activation studies, multi-arm chronic somatotroph stimulation protocols, systematic DAC/noDAC comparative pharmacology, and large-scale albumin bioconjugation research. The 10 mg format supports high-volume research laboratories and multi-investigator collaborations requiring extended-duration experimental designs."
+          text: "CJC-1295 With DAC 10 mg is used for detailed sustained GHRH receptor activation studies, multi-arm chronic somatotroph stimulation protocols, systematic DAC/noDAC comparative pharmacology, and large-scale albumin bioconjugation research. The 10 mg format supports high-volume research laboratories and multi-investigator collaborations requiring extended-duration experimental designs."
       - "@type": "Question"
         name: "What is the mechanism of the DAC modification?"
         acceptedAnswer:
@@ -86,7 +86,7 @@ document_id: "HKPW-cjc-1295-with-dac-10-mgin-vitro-research-peptide-v1.0"
 
 ## 1. Product Identity & Specifications
 
-CJC-1295 With DAC 10 mg is the maximum-quantity configuration in HKPEPTIDE WORLDWIDE's long-acting GHRH analogue product line. Engineered for high-volume research laboratories conducting comprehensive sustained receptor occupancy studies, multi-arm chronic exposure protocols, and large-scale albumin bioconjugation research, the 10 mg format provides the largest single-vial quantity of this uniquely engineered peptide. With its ~8-day plasma half-life — achieved through covalent, irreversible albumin binding via the maleimidopropionic acid (DAC) linker at Lys²⁰ — CJC-1295 With DAC represents a paradigm-shifting approach to peptide half-life extension and sustained GPCR pharmacology.
+CJC-1295 With DAC 10 mg is the maximum-quantity configuration in HKPEPTIDE WORLDWIDE's long-acting GHRH analogue product line. Engineered for high-volume research laboratories conducting detailed sustained receptor occupancy studies, multi-arm chronic exposure protocols, and large-scale albumin bioconjugation research, the 10 mg format provides the largest single-vial quantity of this uniquely engineered peptide. With its ~8-day plasma half-life — achieved through covalent, irreversible albumin binding via the maleimidopropionic acid (DAC) linker at Lys²⁰ — CJC-1295 With DAC represents a paradigm-shifting approach to peptide half-life extension and sustained GPCR pharmacology.
 
 | Parameter | Specification |
 |---|---|
@@ -114,7 +114,7 @@ CJC-1295 With DAC 10 mg is the maximum-quantity configuration in HKPEPTIDE WORLD
 
 CJC-1295 With DAC represents a landmark achievement in peptide half-life extension — the first clinically demonstrated application of covalent albumin bioconjugation for therapeutic peptide delivery. ConjuChem Biotechnologies developed the Drug Affinity Complex (DAC) technology to address the fundamental limitation of GRF(1-29): potent GHRH receptor agonism constrained by a sub-10-minute plasma half-life. The DAC linker — a maleimidopropionic acid moiety conjugated to Lys²⁰ — exploits albumin's unique biology: as the most abundant plasma protein (~600 μM) with a ~19-day half-life, albumin serves as an ideal endogenous carrier. The maleimide group selectively and irreversibly reacts with albumin's single free cysteine (Cys³⁴), forming a covalent thioether bond that tethers the therapeutic peptide to this long-circulating carrier.
 
-Jetté et al. (2005) provided the foundational demonstration: CJC-1295-albumin bioconjugates retain full GHRH receptor binding affinity (IC₅₀ ~1.5 nM) and produce sustained GH/IGF-1 elevations for 6 days following a single injection in rats. Teichman et al. (2006) confirmed clinical viability with once-weekly dosing producing sustained GH/IGF-1 increases over 7-14 days in healthy adults. The 10 mg format enables the most ambitious research designs — multi-week chronic exposure protocols, systematic DAC/noDAC comparative transcriptomics, and comprehensive structure-activity relationship studies across the CJC-1295/GHRP peptide family.
+Jetté et al. (2005) provided the foundational demonstration: CJC-1295-albumin bioconjugates retain full GHRH receptor binding affinity (IC₅₀ ~1.5 nM) and produce sustained GH/IGF-1 elevations for 6 days following a single injection in rats. Teichman et al. (2006) confirmed clinical viability with once-weekly dosing producing sustained GH/IGF-1 increases over 7-14 days in healthy adults. The 10 mg format enables the most ambitious research designs — multi-week chronic exposure protocols, systematic DAC/noDAC comparative transcriptomics, and detailed structure-activity relationship studies across the CJC-1295/GHRP peptide family.
 
 ---
 
@@ -130,7 +130,7 @@ The CJC-1295-albumin conjugate maintains high-affinity GHRH-R binding and drives
 
 ### 3.3 Pulsatility Coding and Differential Gene Expression
 
-The 10 mg format enables the most comprehensive investigations of "GH pulsatility coding" — the phenomenon whereby the temporal pattern of GH secretion (pulse amplitude, frequency, and interpulse interval) encodes information that produces qualitatively different biological outputs compared to tonic GH elevation. Comparative transcriptomic and phospho-proteomic analyses of cells exposed to pulsatile (Without DAC) vs. sustained (With DAC) GHRH-R activation can reveal the molecular basis of this temporal signal decoding — a fundamental question with implications extending beyond endocrinology to neuroscience, immunology, and circadian biology (PMID: 11739333).
+The 10 mg format enables the most detailed investigations of "GH pulsatility coding" — the phenomenon whereby the temporal pattern of GH secretion (pulse amplitude, frequency, and interpulse interval) encodes information that produces qualitatively different biological outputs compared to tonic GH elevation. Comparative transcriptomic and phospho-proteomic analyses of cells exposed to pulsatile (Without DAC) vs. sustained (With DAC) GHRH-R activation can reveal the molecular basis of this temporal signal decoding — a fundamental question with implications extending beyond endocrinology to neuroscience, immunology, and circadian biology (PMID: 11739333).
 
 ---
 
@@ -138,7 +138,7 @@ The 10 mg format enables the most comprehensive investigations of "GH pulsatilit
 
 The 10 mg CJC-1295 With DAC configuration supports:
 
-- **Comprehensive Chronic Exposure Protocols:** Multi-week sustained activation studies with daily sampling for GH secretion, cAMP dynamics, and receptor trafficking endpoints
+- **Detailed Chronic Exposure Protocols:** Multi-week sustained activation studies with daily sampling for GH secretion, cAMP dynamics, and receptor trafficking endpoints
 - **Systematic DAC/noDAC Comparative Omics:** Paired RNA-seq, phospho-proteomic, and metabolomic profiling of cells under sustained vs. pulsatile GHRH-R activation
 - **Multi-Analogue Pharmacology Panels:** Head-to-head comparison of CJC-1295 With DAC, Without DAC, Sermorelin, Tesamorelin, and custom GHRH analogues in identical chronic exposure conditions
 - **Albumin Bioconjugation Optimization:** Systematic investigation of conjugation conditions (pH, temperature, molar ratio, time) and conjugate characterization by SEC-MALS, SDS-PAGE, and functional assay
@@ -170,7 +170,7 @@ The 10 mg CJC-1295 With DAC configuration supports:
 |---|---|---|
 | 2 mg | HKPW-CJC-DAC-2MG | Pilot studies, bioconjugation research |
 | 5 mg | HKPW-CJC-DAC-5MG | Chronic exposure, receptor desensitization |
-| 10 mg | HKPW-CJC-DAC-10MG | Extended-duration protocols, comprehensive studies |
+| 10 mg | HKPW-CJC-DAC-10MG | Extended-duration protocols, detailed studies |
 
 ---
 
@@ -214,7 +214,7 @@ No — the conjugate retains full affinity (IC₅₀ ~1.5 nM). DAC placement at 
 For most applications: sterile PBS (pH 7.4). For DAC functionality studies: degassed buffer at pH 6.5-7.0 immediately before use. For pre-conjugated experiments: pre-incubate with albumin (4:1) for 30 min.
 
 ### Q4: Why choose 10 mg over smaller formats?
-The 10 mg format supports the most ambitious experimental designs: multi-week chronic exposure protocols, comprehensive omics studies (RNA-seq, phospho-proteomics), multi-analogue comparative pharmacology panels, and extended in vivo protocols — all from a single, well-characterized lot.
+The 10 mg format supports the most ambitious experimental designs: multi-week chronic exposure protocols, detailed omics studies (RNA-seq, phospho-proteomics), multi-analogue comparative pharmacology panels, and extended in vivo protocols — all from a single, well-characterized lot.
 
 ### Q5: Is a Certificate of Analysis provided?
 Yes. Every shipment includes a batch-specific CoA with full analytical documentation.

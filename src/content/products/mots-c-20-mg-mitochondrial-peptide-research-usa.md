@@ -35,7 +35,7 @@ jsonLd:
         name: "What research applications are best suited for MOTS-c 20 mg?"
         acceptedAnswer:
           "@type": "Answer"
-          text: "MOTS-c 20 mg is ideal for controlled laboratory studies including AMPK signaling pathway analysis, glucose uptake quantification, mitochondrial respiration measurement (Seahorse), comprehensive dose-response curve generation, and gene expression profiling. The 20 mg format supports multiple experimental replicates with robust statistical power."
+          text: "MOTS-c 20 mg is ideal for controlled laboratory studies including AMPK signaling pathway analysis, glucose uptake quantification, mitochondrial respiration measurement (Seahorse), full dose-response curve generation, and gene expression profiling. The 20 mg format supports multiple experimental replicates with robust statistical power."
       - "@type": "Question"
         name: "What is the purity of MOTS-c 20 mg?"
         acceptedAnswer:
@@ -86,7 +86,7 @@ document_id: "HKPW-mots-c-20-mg-mitochondrial-peptide-research-usa-v1.0"
 
 ## 1. Product Identity & Specifications
 
-MOTS-c 20 mg is the moderate-quantity research configuration in HKPEPTIDE WORLDWIDE's MOTS-c product line. This dosage is optimized for controlled, reproducible experimental designs requiring sufficient material for comprehensive dose-response characterization, multiple time-course experiments, and parallel investigation of multiple metabolic endpoints. The 20 mg format provides the identical 16-amino acid mitochondrial-derived peptide that has been extensively characterized as a metabolic regulator acting through the AMPK signaling axis and the folate cycle/purine biosynthesis pathway (PMID: 25738459, PMID: 27667662).
+MOTS-c 20 mg is the moderate-quantity research configuration in HKPEPTIDE WORLDWIDE's MOTS-c product line. This dosage is optimized for controlled, reproducible experimental designs requiring sufficient material for full dose-response characterization, multiple time-course experiments, and parallel investigation of multiple metabolic endpoints. The 20 mg format provides the identical 16-amino acid mitochondrial-derived peptide that has been extensively characterized as a metabolic regulator acting through the AMPK signaling axis and the folate cycle/purine biosynthesis pathway (PMID: 25738459, PMID: 27667662).
 
 | Parameter | Specification |
 |---|---|
@@ -110,7 +110,7 @@ MOTS-c 20 mg is the moderate-quantity research configuration in HKPEPTIDE WORLDW
 
 MOTS-c (MRWQEMGYIFYPRKLR) was discovered in 2015 through a systematic search for short open reading frames (sORFs) within the mitochondrial genome that could encode biologically active peptides (PMID: 25738459). The identification of MOTS-c within the 12S rRNA gene (MT-RNR1)—a gene previously assumed to function exclusively as a structural RNA component of the mitochondrial ribosome—represented a paradigm shift in mitochondrial biology, demonstrating that the mitochondrial genome harbors a previously unrecognized repertoire of peptide-coding sequences with systemic metabolic regulatory functions.
 
-MOTS-c belongs to the expanding family of mitochondrial-derived peptides (MDPs) that also includes humanin (encoded by the 16S rRNA gene, MT-RNR2) and the SHLP (small humanin-like peptide) family. However, MOTS-c is distinguished by its unique mechanism of action: rather than acting through cell-surface receptors like most peptide hormones, MOTS-c translocates to the nucleus to directly regulate nuclear gene expression, a property that places it at the frontier of mitonuclear communication—the bidirectional signaling between mitochondria and the nucleus that coordinates cellular metabolism.
+MOTS-c belongs to the expanding family of mitochondrial-derived peptides (MDPs) that also includes humanin (encoded by the 16S rRNA gene, MT-RNR2) and the SHLP (small humanin-like peptide) family. But MOTS-c is distinguished by its unique mechanism of action: rather than acting through cell-surface receptors like most peptide hormones, MOTS-c translocates to the nucleus to directly regulate nuclear gene expression, a property that places it at the frontier of mitonuclear communication—the bidirectional signaling between mitochondria and the nucleus that coordinates cellular metabolism.
 
 The metabolic effects of MOTS-c are profound and multi-faceted. In the original characterization study, MOTS-c administration to high-fat diet (HFD)-fed mice prevented diet-induced obesity, reduced hepatic steatosis, enhanced skeletal muscle glucose uptake, improved whole-body insulin sensitivity, and increased energy expenditure—all without significant effects on food intake. These metabolic benefits were AMPK-dependent and were observed in both prevention and intervention paradigms, establishing MOTS-c as a bona fide metabolic regulator (PMID: 25738459).
 
@@ -144,7 +144,7 @@ AMPK activation by MOTS-c triggers coordinated metabolic reprogramming: (1) GLUT
 
 The 20 mg MOTS-c configuration is ideally suited for:
 
-- **Comprehensive AMPK Signaling Studies:** Concentration-response (0.1–100 μM) and time-course (0.5–48 h) characterization of AMPKα phosphorylation, ACC phosphorylation, and downstream target activation in C2C12, HepG2, and 3T3-L1 cell models
+- **Detailed AMPK Signaling Studies:** Concentration-response (0.1–100 μM) and time-course (0.5–48 h) characterization of AMPKα phosphorylation, ACC phosphorylation, and downstream target activation in C2C12, HepG2, and 3T3-L1 cell models
 - **Glucose Metabolism Quantification:** [³H]-2-deoxyglucose or 2-NBDG uptake assays under basal and insulin-stimulated conditions, with and without AMPK inhibition
 - **Mitochondrial Bioenergetics:** Seahorse XF Mito Stress Test and Glycolysis Stress Test in MOTS-c-treated cells, quantifying OCR, ECAR, basal respiration, ATP-linked respiration, proton leak, and spare respiratory capacity
 - **Nuclear Translocation Kinetics:** Live-cell imaging of fluorescently labeled MOTS-c for uptake, cytoplasmic-nuclear partitioning, and intranuclear distribution
@@ -173,7 +173,7 @@ The 20 mg MOTS-c configuration is ideally suited for:
 | Dosage | SKU | Research Application |
 |---|---|---|
 | 10 mg | HKPW-MOTSC-10MG | Pilot studies, method development |
-| 20 mg | HKPW-MOTSC-20MG | Controlled experiments, comprehensive dose-response |
+| 20 mg | HKPW-MOTSC-20MG | Controlled experiments, full dose-response |
 | 30 mg | HKPW-MOTSC-30MG | Multi-phase protocols, comparative pharmacology |
 | 40 mg | HKPW-MOTSC-40MG | Extended programs, multi-endpoint designs |
 
@@ -217,10 +217,10 @@ At a typical working concentration of 10 μM in cell culture (21.7 μg/mL), a si
 Sterile phosphate-buffered saline (PBS, pH 7.4) is the recommended solvent. MOTS-c is highly soluble in aqueous buffers (>10 mg/mL) due to its charged residues. For stock solutions, sterile water may also be used. Avoid DMSO unless absolutely required, as it may interfere with MOTS-c's nuclear translocation by altering membrane properties. For cell-based assays, MOTS-c can be added directly to serum-containing culture media.
 
 ### Q3: Does MOTS-c require serum-free conditions?
-No. MOTS-c is effective in the presence of serum. However, researchers should note that MOTS-c binds to serum albumin, which may modestly reduce the effective free concentration. For accurate EC₅₀ determination, perform dose-response experiments in both serum-containing (10% FBS) and serum-reduced (0.5% FBS) conditions to establish the appropriate concentration range.
+No. MOTS-c is effective in the presence of serum. But researchers should note that MOTS-c binds to serum albumin, which may modestly reduce the effective free concentration. For accurate EC₅₀ determination, perform dose-response experiments in both serum-containing (10% FBS) and serum-reduced (0.5% FBS) conditions to establish the appropriate concentration range.
 
 ### Q4: What are the key differences between MOTS-c and exercise?
-MOTS-c is considered an "exercise mimetic" because it recapitulates several metabolic effects of exercise: AMPK activation, GLUT4 translocation, enhanced mitochondrial respiration, and increased fatty acid oxidation. Endogenous MOTS-c levels increase acutely in human skeletal muscle following high-intensity exercise (PMID: 33473109), suggesting that exercise-induced MOTS-c secretion contributes to the systemic metabolic benefits of physical activity. However, MOTS-c acts primarily through the folate cycle/AICAR mechanism, whereas exercise activates AMPK through multiple pathways including AMP/ADP accumulation, CaMKKβ activation by Ca²⁺, and adiponectin signaling.
+MOTS-c is considered an "exercise mimetic" because it recapitulates several metabolic effects of exercise: AMPK activation, GLUT4 translocation, enhanced mitochondrial respiration, and increased fatty acid oxidation. Endogenous MOTS-c levels increase acutely in human skeletal muscle following high-intensity exercise (PMID: 33473109), suggesting that exercise-induced MOTS-c secretion contributes to the systemic metabolic benefits of physical activity. But MOTS-c acts primarily through the folate cycle/AICAR mechanism, whereas exercise activates AMPK through multiple pathways including AMP/ADP accumulation, CaMKKβ activation by Ca²⁺, and adiponectin signaling.
 
 ### Q5: Can MOTS-c be used in combination with other mitochondrial peptides?
 Yes. MOTS-c is frequently studied alongside humanin and SS-31 in mitochondrial research. MOTS-c and humanin have distinct mechanisms (AMPK/folate cycle vs. BAX/IGFBP-3 interaction) and may produce additive or synergistic effects on metabolic endpoints. MOTS-c and SS-31 target different aspects of mitochondrial biology (metabolic regulation vs. membrane stabilization), making their combined use valuable for studies of integrated mitochondrial function.

@@ -33,7 +33,7 @@ SNAP-8 10 mg Cosmetic Research Peptide USA Overview of SNAP-8 10 mg SNAP-8 (Acet
 
 ### Structural Identity & Pharmacological Classification
 
-SNAP-8 (SNAP-25 Inhibitor / Anti-Wrinkle Peptide) is supplied as a 10 mg research-grade lyophilized powder for controlled laboratory investigation. CAS: 868844-74-0. The molecular architecture — Ac-Glu-Glu-Met-Gln-Arg-Arg-Ala-Asp-NH2 — confers specific structural features that determine receptor binding kinetics, metabolic stability, and biological activity profiles relevant to preclinical research applications. Each batch is synthesized under strictly controlled solid-phase peptide synthesis (SPPS) conditions using Fmoc chemistry, purified via preparative reverse-phase HPLC, and verified through comprehensive analytical characterization including high-resolution mass spectrometry and amino acid analysis.
+SNAP-8 (SNAP-25 Inhibitor / Anti-Wrinkle Peptide) is supplied as a 10 mg research-grade lyophilized powder for controlled laboratory investigation. CAS: 868844-74-0. The molecular architecture — Ac-Glu-Glu-Met-Gln-Arg-Arg-Ala-Asp-NH2 — confers specific structural features that determine receptor binding kinetics, metabolic stability, and biological activity profiles relevant to preclinical research applications. Each batch is synthesized under strictly controlled solid-phase peptide synthesis (SPPS) conditions using Fmoc chemistry, purified via preparative reverse-phase HPLC, and verified through detailed analytical characterisation including high-resolution mass spectrometry and amino acid analysis.
 
 ### Primary Mechanism of Action
 

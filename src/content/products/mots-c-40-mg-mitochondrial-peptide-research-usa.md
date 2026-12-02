@@ -33,7 +33,7 @@ MOTS-c 40 mg Mitochondrial-Derived Research Peptide USA Overview of MOTS-c 40 mg
 
 ### Structural Identity & Pharmacological Classification
 
-MOTS-C (Mitochondrial-Derived Peptide) is supplied as a 40 mg research-grade lyophilized powder for controlled laboratory investigation. CAS: 1628322-46-2. The molecular architecture — H-Met-Arg-Trp-Gln-Glu-Met-Gly-Tyr-Ile-Phe-Tyr-Pro-Arg-Lys-Leu-Arg-OH — confers specific structural features that determine receptor binding kinetics, metabolic stability, and biological activity profiles relevant to preclinical research applications. Each batch is synthesized under strictly controlled solid-phase peptide synthesis (SPPS) conditions using Fmoc chemistry, purified via preparative reverse-phase HPLC, and verified through comprehensive analytical characterization including high-resolution mass spectrometry and amino acid analysis.
+MOTS-C (Mitochondrial-Derived Peptide) is supplied as a 40 mg research-grade lyophilized powder for controlled laboratory investigation. CAS: 1628322-46-2. The molecular architecture — H-Met-Arg-Trp-Gln-Glu-Met-Gly-Tyr-Ile-Phe-Tyr-Pro-Arg-Lys-Leu-Arg-OH — confers specific structural features that determine receptor binding kinetics, metabolic stability, and biological activity profiles relevant to preclinical research applications. Each batch is synthesized under strictly controlled solid-phase peptide synthesis (SPPS) conditions using Fmoc chemistry, purified via preparative reverse-phase HPLC, and verified through detailed analytical characterisation including high-resolution mass spectrometry and amino acid analysis.
 
 ### Primary Mechanism of Action
 

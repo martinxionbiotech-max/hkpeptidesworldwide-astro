@@ -193,7 +193,7 @@ Yes, AICAR is extensively utilized in in-vivo rodent models. Published protocols
 
 ### 5. What purity grade does HKPEPTIDE WORLDWIDE supply for AICAR 5 mg?
 
-HKPEPTIDE WORLDWIDE supplies AICAR 5 mg at ≥98% purity verified by reverse-phase HPLC with UV detection at 260 nm. Identity confirmation is performed via LC-MS (ESI+, molecular ion ⁺ m/z 339.1). Each batch is accompanied by a comprehensive Certificate of Analysis (CoA) that includes retention time, purity percentage, mass spectrum, residual solvent analysis, water content, and endotoxin levels. Laboratory researchers can request batch-specific CoA documentation at any time.
+HKPEPTIDE WORLDWIDE supplies AICAR 5 mg at ≥98% purity verified by reverse-phase HPLC with UV detection at 260 nm. Identity confirmation is performed via LC-MS (ESI+, molecular ion ⁺ m/z 339.1). Each batch is accompanied by a full Certificate of Analysis (CoA) that includes retention time, purity percentage, mass spectrum, residual solvent analysis, water content, and endotoxin levels. Laboratory researchers can request batch-specific CoA documentation at any time.
 
 ---
 

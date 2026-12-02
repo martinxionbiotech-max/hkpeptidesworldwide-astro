@@ -47,9 +47,9 @@ Retatrutide 40 mg is a research-grade synthetic peptide supplied exclusively for
 
 Retatrutide (developmental designation LY3437943) is a rationally designed unimolecular peptide that functions as a balanced triple agonist at the glucose-dependent insulinotropic polypeptide (GIP) receptor, the glucagon-like peptide-1 (GLP-1) receptor, and the glucagon (GCGR) receptor. The peptide's pharmacological architecture—a 39-amino acid backbone conjugated with a C20 fatty diacid moiety through a gamma-glutamic acid linker—delivers a molecular weight of approximately 4845.5 Daltons and enables simultaneous engagement of three class B G protein-coupled receptors that play central roles in metabolic regulation. This triple agonist mechanism distinguishes Retatrutide as the most advanced commercially available peptide for multi-receptor metabolic pharmacology research.
 
-The 40 mg format is designed for research organizations with established, high-throughput triple agonist capabilities requiring large quantities for sustained investigation. At this dosage level, institutions can execute comprehensive, multi-year research programs; support multiple simultaneous investigator-led projects; conduct extensive high-throughput screening campaigns; develop and validate analytical methods requiring large quantities of reference material; and maintain peptide repositories for distribution to affiliated laboratories. The 40 mg vial ensures research continuity by providing a single, well-characterized batch sufficient for extended experimental timelines, eliminating the variability associated with switching between multiple smaller batches.
+The 40 mg format is designed for research organizations with established, high-throughput triple agonist capabilities requiring large quantities for sustained investigation. At this dosage level, institutions can execute detailed, multi-year research programs; support multiple simultaneous investigator-led projects; conduct extensive high-throughput screening campaigns; develop and validate analytical methods requiring large quantities of reference material; and maintain peptide repositories for distribution to affiliated laboratories. The 40 mg vial ensures research continuity by providing a single, well-characterized batch sufficient for extended experimental timelines, eliminating the variability associated with switching between multiple smaller batches.
 
-Manufactured under controlled conditions using solid-phase peptide synthesis methodology and purified by preparative HPLC, each batch of Retatrutide 40 mg undergoes comprehensive analytical characterization to verify ≥98% purity by analytical HPLC and confirm molecular identity by high-resolution mass spectrometry. HK Peptides Worldwide distributes this product exclusively for in-vitro research applications to qualified research institutions and laboratories. This product is categorically not intended for human consumption, veterinary application, clinical treatment, or diagnostic use.
+Manufactured under controlled conditions using solid-phase peptide synthesis methodology and purified by preparative HPLC, each batch of Retatrutide 40 mg undergoes detailed analytical characterisation to verify ≥98% purity by analytical HPLC and confirm molecular identity by high-resolution mass spectrometry. HK Peptides Worldwide distributes this product exclusively for in-vitro research applications to qualified research institutions and laboratories. This product is categorically not intended for human consumption, veterinary application, clinical treatment, or diagnostic use.
 
 ## Molecular Mechanism and Research Background
 
@@ -89,7 +89,7 @@ The 40 mg format is optimized for institutional core facilities, shared research
 
 The 40 mg quantity supports high-throughput screening campaigns of significant scope:
 - Full concentration-response profiling across hundreds of receptor mutants or variants
-- Screening against comprehensive GPCR panels for selectivity assessment
+- Screening against detailed GPCR panels for selectivity assessment
 - Combination screening with extensive compound libraries for interaction studies
 - CRISPR-based functional genomics screens examining modifiers of Retatrutide response
 
@@ -111,7 +111,7 @@ For research groups with multi-year funding cycles, the 40 mg format provides a 
 
 ### Institutional Peptide Characterization Programs
 
-The 40 mg quantity supports comprehensive institutional programs for peptide characterization including:
+The 40 mg quantity supports detailed institutional programs for peptide characterization including:
 - Advanced structural characterization (circular dichroism, NMR, X-ray crystallography)
 - Biophysical characterization (analytical ultracentrifugation, dynamic light scattering)
 - Stability profiling under diverse conditions (pH, temperature, light, oxidation)
@@ -168,7 +168,7 @@ The 40 mg format strikes an optimal balance for institutional core facilities: s
 
 ## Quality Assurance, Storage, and Compliance
 
-Retatrutide 40 mg undergoes comprehensive release testing (HPLC purity ≥98%, ESI-MS identity, peptide content, residual TFA, residual solvents, endotoxin ≤1.0 EU/mg, bioburden ≤100 CFU/g). Store at -20°C protected from light and moisture. Reconstituted solutions should be aliquoted and stored at -20°C or -80°C. This is a Research Use Only product, not FDA-approved, and carries no therapeutic claims. Researchers assume responsibility for institutional and regulatory compliance.
+Retatrutide 40 mg undergoes detailed release testing (HPLC purity ≥98%, ESI-MS identity, peptide content, residual TFA, residual solvents, endotoxin ≤1.0 EU/mg, bioburden ≤100 CFU/g). Store at -20°C protected from light and moisture. Reconstituted solutions should be aliquoted and stored at -20°C or -80°C. This is a Research Use Only product, not FDA-approved, and carries no therapeutic claims. Researchers assume responsibility for institutional and regulatory compliance.
 
 ## Frequently Asked Questions (FAQ)
 
