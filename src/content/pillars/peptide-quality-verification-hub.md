@@ -606,6 +606,14 @@ Optimal storage depends on format. Lyophilized (freeze-dried) peptides: Store at
 
 ---
 
+## The Author's Take
+
+**Position.** A certificate of analysis is a claim package, not a guarantee. Its value depends on what was tested, which lot it describes, how the method was validated and whether the result is linked to the material in the vial.
+
+**Reasoning.** A purity percentage without a method, wavelength and lot identifier is not a complete analytical record. Mass confirmation without sample preparation details can be difficult to reproduce. The useful question is not “does a COA exist?” but “can this document be tied to this lot, and does it answer the identity and purity questions that matter for this material?”
+
+**Disclosure.** This is the editorial position of the HKPEPTIDE WORLDWIDE quality team. It is a documentation standard, not a certification of any particular batch or supplier.
+
 ## 10. References
 
 1. Bansal R, Gupta A, Verma AK. Quality control of peptide drugs: analytical methods for identity, purity, and content. *J Pharm Biomed Anal*. 2018;158:376-389. PMID: 29754458.

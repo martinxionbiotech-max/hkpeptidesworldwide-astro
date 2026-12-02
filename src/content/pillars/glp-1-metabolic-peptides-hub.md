@@ -664,6 +664,14 @@ NAD+ is the central coenzyme linking cellular redox status to sirtuin-mediated m
 
 ---
 
+## The Author's Take
+
+**Position.** The incretin field is not one “weight-loss peptide” story. Receptor selectivity, half-life, formulation and the assay context are separate variables, and collapsing them into a single potency ranking produces misleading comparisons.
+
+**Reasoning.** GLP-1, GIP and glucagon receptor activity do not move together, and a longer half-life is not automatically a better research tool. A compound can look stronger in one cell system and weaker in another because the readout, incubation time and receptor density differ. The useful comparison is the full experimental context, not a single headline number.
+
+**Disclosure.** This is an editorial assessment by the HKPEPTIDE WORLDWIDE research team. It is not medical advice and does not establish efficacy or suitability for any particular study.
+
 ## 8. References
 
 1. Lau J, Bloch P, Schäffer L, et al. Discovery of the once-weekly glucagon-like peptide-1 (GLP-1) analogue semaglutide. *J Med Chem*. 2015;58(18):7370-7380. PMID: 28102847.

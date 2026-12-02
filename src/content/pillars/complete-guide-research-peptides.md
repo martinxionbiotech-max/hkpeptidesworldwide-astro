@@ -533,6 +533,14 @@ First, verify your reconstitution and handling procedures — improper storage, 
 
 ---
 
+## The Author's Take
+
+**Position.** A research peptide should be evaluated as a specification, not as a category promise. Identity, purity basis, counter-ion form and lot documentation matter more than the compound name on the label.
+
+**Reasoning.** The same peptide name can describe different salt forms, purities and water content. Those differences change mass balance and can change an assay result even when the chromatogram looks acceptable. A buyer who compares only the headline purity misses the part of the record that makes the material usable.
+
+**Disclosure.** This is the editorial position of the HKPEPTIDE WORLDWIDE research team, not a claim that any single supplier or product is suitable for a particular experiment. Product pages and certificates remain the controlling records.
+
 ## 9. References and Further Reading
 
 1. Kim TY, et al. MOTS-c: A novel mitochondrial-derived peptide regulating metabolism. *Trends Endocrinol Metab*. 2021;32(4):233-246. PMID: 33417066.

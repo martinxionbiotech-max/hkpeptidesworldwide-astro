@@ -130,6 +130,14 @@ Include: peptide source + CAS + lot number, HPLC purity data, reconstitution con
 
 ---
 
+## The Author's Take
+
+**Position.** “Regenerative” is a category label, not an evidence level. In-vitro migration, animal wound models and human clinical outcomes answer different questions, and a product page should not let one stand in for another.
+
+**Reasoning.** A peptide can change fibroblast movement in a dish without producing a clinically meaningful repair effect. Conversely, a negative in-vitro result does not automatically rule out activity in a more complex model. The honest comparison names the model, the endpoint and the direction of the result before it names the compound.
+
+**Disclosure.** This is the editorial view of the HKPEPTIDE WORLDWIDE research team, not a claim of therapeutic benefit. Research-use status and the underlying publications remain the relevant evidence record.
+
 ## 6. References
 
 1. Seiwerth S, et al. BPC-157. *Curr Pharm Des*. 2018. PMID: 29345578
