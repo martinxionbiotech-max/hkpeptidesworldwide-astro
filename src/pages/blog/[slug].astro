@@ -13,7 +13,8 @@ export async function getStaticPaths() {
 
 const { entry } = Astro.props;
 const { Content } = await render(entry);
-const { title, description, pubDate, author, image, tags } = entry.data;
+const { title, description, pubDate, date, last_updated, reviewed_by, author, image, tags } = entry.data;
+const published = date ?? pubDate;
 
 function formatDate(date?: Date) {
   if (!date) return '';
@@ -28,8 +29,13 @@ const blogSchema = {
       "@type": "BlogPosting",
       "headline": title,
       "description": description,
-      "datePublished": pubDate?.toISOString(),
-      "author": author ? { "@type": "Person", "name": author } : { "@type": "Organization", "name": "HK Peptides Worldwide" },
+      "datePublished": published?.toISOString(),
+      "dateModified": last_updated?.toISOString(),
+      "author": author
+        ? (author.toLowerCase().includes('team')
+          ? { "@type": "Organization", "name": author }
+          : { "@type": "Person", "name": author })
+        : { "@type": "Organization", "name": "HK Peptides Worldwide" },
       "publisher": { "@id": "https://hkpeptides.net/#organization" },
       "url": `https://hkpeptides.net${pageUrl}`,
       "isPartOf": { "@id": "https://hkpeptides.net/blog/#blog" }
@@ -60,7 +66,9 @@ const blogSchema = {
       <h1 class="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl lg:text-5xl">{title}</h1>
       <div class="mt-4 flex flex-wrap items-center gap-3 text-sm text-gray-400">
         {author && <span class="font-medium text-gray-600">{author}</span>}
-        {pubDate && <time datetime={pubDate.toISOString()}>{formatDate(pubDate)}</time>}
+        {published && <time datetime={published.toISOString()}>{formatDate(published)}</time>}
+        {last_updated && <span>Updated {formatDate(last_updated)}</span>}
+        {reviewed_by && <span>Reviewed by {reviewed_by}</span>}
       </div>
       {tags && tags.length > 0 && (
         <div class="mt-4 flex flex-wrap gap-2">

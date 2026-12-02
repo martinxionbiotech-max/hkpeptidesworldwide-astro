@@ -8,6 +8,9 @@ const products = defineCollection({
     description: z.string().optional(),
     category: z.string().optional(),
     price: z.number().optional(),
+    date: z.coerce.date().optional(),
+    last_updated: z.coerce.date().optional(),
+    reviewed_by: z.string().optional(),
     pubDate: z.coerce.date().optional(),
     image: z.string().optional(),
     tags: z.array(z.string()).optional(),
@@ -25,6 +28,9 @@ const blog = defineCollection({
   schema: z.object({
     title: z.string(),
     description: z.string().optional(),
+    date: z.coerce.date().optional(),
+    last_updated: z.coerce.date().optional(),
+    reviewed_by: z.string().optional(),
     pubDate: z.coerce.date().optional(),
     author: z.string().optional(),
     image: z.string().optional(),
@@ -37,6 +43,9 @@ const pages = defineCollection({
   schema: z.object({
     title: z.string(),
     description: z.string().optional(),
+    date: z.coerce.date().optional(),
+    last_updated: z.coerce.date().optional(),
+    reviewed_by: z.string().optional(),
     pubDate: z.coerce.date().optional(),
   }),
 });
@@ -46,6 +55,9 @@ const pillars = defineCollection({
   schema: z.object({
     title: z.string(),
     description: z.string().optional(),
+    date: z.coerce.date().optional(),
+    last_updated: z.coerce.date().optional(),
+    reviewed_by: z.string().optional(),
     pubDate: z.coerce.date().optional(),
     order: z.number().optional(),
   }),
