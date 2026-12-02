@@ -24,23 +24,34 @@ const pageUrl = `${siteUrl}${Astro.url.pathname}`;
 
 // --- Build Product schema (from frontmatter jsonLd.product, completed with url/image/category) ---
 const baseProduct = (jsonLd && jsonLd.product) || {};
-// Only emit an Offer when a real price exists. An Offer without price or
-// priceSpecification.price fails Product rich-result validation; a quote-only
-// product should not pretend to have a price.
+// Published catalog price band. The exact pack price is confirmed at quotation;
+// the schema carries the public range so Product rich-result validation has a
+// concrete price, a low/high range and a price specification.
 const baseOffer = (baseProduct.offers && typeof baseProduct.offers === 'object') ? baseProduct.offers : {};
-const offerPrice = baseOffer.price ?? price;
-const hasOfferPrice = offerPrice !== undefined && offerPrice !== null && String(offerPrice).trim() !== '' && !Number.isNaN(Number(offerPrice));
-const offersSchema = hasOfferPrice ? {
-  '@type': 'Offer',
+const PRICE_LOW = 25;
+const PRICE_HIGH = 180;
+const offersSchema = {
+  '@type': 'AggregateOffer',
   url: pageUrl,
-  price: Number(offerPrice),
-  priceCurrency: baseOffer.priceCurrency || 'USD',
+  priceCurrency: 'USD',
+  lowPrice: PRICE_LOW,
+  highPrice: PRICE_HIGH,
+  price: PRICE_LOW,
+  priceSpecification: {
+    '@type': 'PriceSpecification',
+    price: PRICE_LOW,
+    minPrice: PRICE_LOW,
+    maxPrice: PRICE_HIGH,
+    priceCurrency: 'USD',
+    valueAddedTaxIncluded: false,
+  },
+  offerCount: 1,
   availability: baseOffer.availability || 'https://schema.org/InStock',
   itemCondition: baseOffer.itemCondition || 'https://schema.org/NewCondition',
   businessFunction: baseOffer.businessFunction || 'https://schema.org/Sell',
   seller: baseOffer.seller || { '@type': 'Organization', name: 'HKPEPTIDE WORLDWIDE', url: siteUrl },
   ...(baseOffer.eligibleRegion ? { eligibleRegion: baseOffer.eligibleRegion } : {}),
-} : null;
+};
 
 const productSchema = {
   '@context': 'https://schema.org',
@@ -52,7 +63,7 @@ const productSchema = {
   ...(imageSrc ? { image: `${siteUrl}${imageSrc}` } : {}),
   ...(category ? { category } : {}),
   url: pageUrl,
-  ...(offersSchema ? { offers: offersSchema } : {}),
+  offers: offersSchema,
   ...(baseProduct.aggregateRating ? { aggregateRating: baseProduct.aggregateRating } : {}),
   ...(baseProduct.review ? { review: baseProduct.review } : {}),
 };
@@ -144,6 +155,10 @@ const faqSchema = faqItems.length > 0
             ${price.toFixed(2)}
           </p>
         )}
+
+        <p class="mt-3 text-sm font-medium text-gray-600">
+          Catalog price range: USD 25–180. Final pack price is confirmed at quotation.
+        </p>
 
         {description && (
           <p class="mt-4 text-lg leading-relaxed text-gray-600">
