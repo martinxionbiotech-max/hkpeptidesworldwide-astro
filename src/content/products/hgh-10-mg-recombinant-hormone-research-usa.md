@@ -20,7 +20,7 @@ jsonLd:
     "@context": "https://schema.org"
     "@type": "Product"
     name: "Human Growth Hormone (Somatropin) 10 mg × 10 vials Research Peptide"
-    description: "Research-grade Human Growth Hormone (Somatropin) 10 mg × 10 vials. CAS: 12629-01-5. Recombinant Human Growth Hormone. Lyophilized powder for laboratory and scientific research purposes only."
+    description: "Research-grade Human Growth Hormone (Somatropin), 10 mg × 10 vials. CAS 12629-01-5. Lyophilized powder for laboratory research only."
     sku: "HKPW-HGH-10-MG-×-10-vials"
   faq:
     "@context": "https://schema.org"
@@ -47,103 +47,183 @@ jsonLd:
 | **Storage** | 2–8°C, desiccated, protected from light |
 | **Classification** | Recombinant Human Growth Hormone |
 
-## Research Background
+The 10 mg pack is the smallest HGH format here: enough material to establish identity, qualify a method and retain a sample without turning a first purchase into a storage project. It is a traceability problem first and a quantity second.
 
-Human Growth Hormone (Somatropin) is a 191-amino acid polypeptide produced by recombinant DNA technology. With a molecular weight of approximately 22,125 Da and two disulfide bonds (Cys⁵³-Cys¹⁶⁵, Cys¹⁸²-Cys¹⁸⁹), HGH is one of the most extensively characterized protein hormones in biomedical research. Its primary mechanism involves direct activation of the Growth Hormone Receptor (GHR), a member of the class I cytokine receptor superfamily, leading to JAK2-STAT5 signaling and subsequent IGF-1 production in the liver and peripheral tissues. HGH research spans body composition, muscle protein metabolism, bone density, lipid metabolism, and the GH/IGF-1 endocrine axis. Unlike GH secretagogue peptides (CJC-1295, GHRP-2, Ipamorelin) which stimulate endogenous GH release, HGH provides exogenous, precisely-dosed GH receptor activation — enabling studies that require defined, reproducible GH exposure independent of pituitary function.
+## What the 10 mg Pack Contains
 
-The 10 mg × 10 vials configuration is manufactured under strict quality control protocols at our ISO-certified facility. Each batch undergoes comprehensive analytical verification including HPLC purity analysis, mass spectrometry identity confirmation, and amino acid analysis. A batch-specific Certificate of Analysis (COA) is included with every order, documenting all quality parameters.
+A 10 mg × 10 vial kit carries ten individually labelled vials. At the stated fill, the kit's nominal content is 100 mg of somatropin. That figure is arithmetic, not an assay result: it assumes every vial contains the labelled fill of the labelled material. The certificate of analysis (COA) describes what the lot actually contains; the vial label tells you which lot you are holding.
 
-For research institutions requiring bulk quantities, we offer tiered wholesale pricing with volume discounts up to 30% on orders of 50+ kits. Custom configurations — including alternative vial fill weights, custom labeling, and OEM/private-label packaging — are available for qualifying wholesale accounts.
+Three quantities are routinely confused at receiving:
 
-## Molecular Mechanisms
-
-### GHR-JAK2-STAT5 Signaling
-
-Direct binding to pre-dimerized GHR → conformational change → JAK2 transphosphorylation → STAT5 recruitment and phosphorylation → nuclear translocation → IGF-1, ALS, and IGFBP-3 gene transcription. This canonical pathway mediates the majority of HGH's anabolic and growth-promoting effects.
-
-### IGF-1 Endocrine Axis
-
-HGH-stimulated hepatic IGF-1 production → systemic IGF-1 elevation → autocrine/paracrine growth signaling in target tissues. IGF-1 is the primary mediator of HGH's effects on longitudinal bone growth and skeletal muscle protein synthesis.
-
-### Lipolysis & Substrate Mobilization
-
-Direct GHR activation on adipocytes → hormone-sensitive lipase phosphorylation → triglyceride hydrolysis → free fatty acid release. This lipolytic effect is a direct GH action independent of IGF-1.
-
-### Insulin Counter-Regulation
-
-GH antagonizes insulin signaling at the post-receptor level → reduced insulin-stimulated glucose uptake in skeletal muscle → physiologically relevant glucose-sparing effect during fasting states.
-
-## Research Applications
-
-- Body Composition & Metabolism Research
-- GH/IGF-1 Endocrine Axis Studies
-- Muscle Protein Metabolism
-- Bone Density & Longitudinal Growth Models
-- Lipolysis & Substrate Utilization
-
-## Comparative Analysis
-
-Compared to GH Secretagogues (CJC-1295, Ipamorelin, GHRP-2): HGH provides direct, dose-controlled GH receptor activation — independent of pituitary GHRH/GHS-R signaling. Secretagogues stimulate endogenous GH release (variable, pulsatile); HGH delivers precise exogenous dosing. Compared to IGF-1: HGH activates both IGF-1-dependent and IGF-1-independent signaling pathways, providing broader biological context. HGH is preferred when studying the full GH response including direct GHR effects that are not replicated by IGF-1 alone.
-
-## Quality Control & Analytical Specifications
-
-| Parameter | Method | Specification |
+| Quantity | Meaning | Where it should appear |
 |---|---|---|
-| Purity | HPLC at 214 nm, C18 column | ≥99% HPLC |
-| Identity (MW) | ESI-MS | ~22,125 Da |
-| Appearance | Visual inspection | White to off-white powder |
-| Peptide Content | Amino acid analysis | ≥80% net peptide |
-| Residual Moisture | Karl Fischer titration | ≤3% |
-| Endotoxin | LAL assay | ≤0.5 EU/mg |
-| Sterility | 0.22 μm membrane filtration | Sterile-filtered |
+| Fill mass | Labelled mass of somatropin per vial (10 mg) | Vial label, carton, COA |
+| Kit content | Fill mass × vial count (100 mg nominal) | Packing slip, inventory record |
+| Peptide content | Net peptide as a percentage of powder mass | COA, amino acid analysis |
 
-## Available Configurations
+A 10 mg label is a mass of protein, not a mass of powder. A lyophilized protein preparation contains buffer salts and a bulking agent in addition to the protein, and it retains residual moisture, so the powder in the vial weighs more than 10 mg. If a researcher weighs the entire cake and treats that number as protein mass, every downstream concentration calculation will be wrong. Use the labelled fill and the COA's peptide content, not the gross powder weight.
 
-| Configuration | Content | Best For |
+## Molecular Identity: The 191-Amino-Acid Reference
+
+Somatropin is a 191-residue polypeptide with a calculated mass of approximately 22,125 Da and two disulfide bonds, Cys⁵³–Cys¹⁶⁵ and Cys¹⁸²–Cys¹⁸⁹. Those two bonds are not decorative. They hold the protein in the fold that the Growth Hormone Receptor (GHR) recognizes, and they are the first thing to check when a lot behaves oddly under non-reducing conditions.
+
+The sequence is the identity anchor. A mass spectrometer can confirm that the dominant species in a vial is about 22 kDa, but an intact mass alone does not prove the sequence: a truncated or substituted protein can land within a few daltons of the expected value, and adducts can shift the measured mass by more than the difference being tested. Mass tells you the size of the molecule; peptide mapping tells you the order of the residues. A credible identity package uses both.
+
+One structural detail is worth keeping straight: pituitary-derived growth hormone contains a minor 20 kDa splice variant in which residues 32–46 are absent, but recombinant somatropin is defined by the 191-residue sequence. A 20 kDa band on a non-reducing gel is therefore not an expected feature of a recombinant lot and should be explained before release. The canonical sequence also has no N-linked glycosylation site, so gross mass heterogeneity points to oxidation, deamidation, adducts or aggregation rather than glycoform variation.
+
+The disulfides also explain a common analytical surprise: under reducing conditions, SDS-PAGE collapses the protein to a monomer band near 22 kDa; under non-reducing conditions, improperly folded or aggregated material can appear at higher mass. Running both gels says more about folding than either alone.
+
+## Lot Traceability Starts With the Label
+
+Traceability is a chain of small records, and the first link is the vial label. A compliant label should let a technician answer five questions without opening a computer: what the material is, the fill mass, the lot number, the storage condition and the research-use restriction. If any are missing or illegible, the vial is not ready for the shelf.
+
+The label is also where most traceability failures begin. Three identifiers are routinely conflated:
+
+| Identifier | Identifies | Changes with |
 |---|---|---|
-| Standard Kit | 10 mg × 10 vials × 10 vials | Evaluation; protocol validation |
-| Bulk Kit | Custom × 10 vials | Chronic studies; repeat orders |
-| OEM/Private Label | Custom configurations | Branded product development |
+| SKU | The catalog configuration (10 mg × 10 vials) | Pack size or product line |
+| Lot number | The manufactured batch | Each production run |
+| Document ID | The controlled document version for this listing | Document revision |
+
+The document ID printed at the top of this page is not a lot number. It identifies the document you are reading. The lot number is the only identifier that ties a specific vial to a specific COA, and it must appear on the vial, the carton, the COA and the packing slip. If the lot number appears only on the outer carton, record the carton-to-vial association before the carton is discarded; without that record, the vials become untraceable the moment the packaging goes in the bin.
+
+A workable receiving sequence is deliberately boring:
+
+1. Photograph the sealed carton and the label before opening anything.
+2. Record the courier, tracking number, receipt date and external condition.
+3. Compare the packing slip, carton label and vial labels for SKU, fill mass and lot number.
+4. Record the storage location and the name of the person who received the kit.
+5. Keep the kit in quarantine until the COA has been checked against the lot.
+
+If the label and the COA disagree, do not relabel the vial and do not average the two documents. Quarantine the kit, photograph the discrepancy, and request a corrected document from the supplier. A relabelled vial is no longer a traceable vial.
+
+## Reading the Certificate of Analysis Against the Lot
+
+A COA is not a brochure. It is a lot-specific record of what was tested, how it was tested, and what the results were. The first check is administrative: the product name, pack size, lot number and CAS number on the COA must match the vial label and the packing slip. A COA for the 15 mg pack is not a substitute for the 10 mg lot, even when the analyte is the same.
+
+The second check is technical. A useful COA answers four questions for each test: what method was used, what specification applied, what result was obtained, and who released the lot. A document that lists only specifications — "purity ≥99%" — without a measured result is a specification sheet, not a certificate.
+
+| COA field | What to verify | Common failure |
+|---|---|---|
+| Lot number | Matches vial, carton and packing slip | Generic or missing lot |
+| Product and pack size | Matches the 10 mg configuration | COA lifted from another pack |
+| Identity | Method named (for example ESI-MS or peptide map) and result stated | "Conforms" with no data |
+| Purity | HPLC method, wavelength and measured percentage | Specification only, no result |
+| Peptide content | Amino acid analysis result | Reported as fill mass |
+| Moisture | Karl Fischer result | Omitted |
+| Endotoxin | LAL method and result | Method not stated |
+| Release | Date and responsible signature | Undated or unsigned |
+
+Two administrative details are easy to miss: the COA should carry an identifiable revision, and it should state the storage condition it supports. A certificate that is silent on storage leaves the receiving lab to guess.
+
+## Identity Confirmation in the Receiving Laboratory
+
+Paperwork narrows the question; instrumentation answers it. A practical identity panel for a 10 mg kit does not need to be elaborate, but it should be orthogonal. One method confirms one property, and the panel is strongest when the methods fail in different ways.
+
+| Test | Question it answers | Sample | Limitation |
+|---|---|---|---|
+| RP-HPLC | Is the main peak consistent with the reference? | One vial per lot | Retention time is method-dependent |
+| SEC-HPLC | How much aggregate or fragment is present? | Same vial | Poor resolution below ~1 kDa |
+| SDS-PAGE (reducing) | Is the monomer near 22 kDa? | Same vial | Low mass accuracy |
+| SDS-PAGE (non-reducing) | Are disulfide-linked species present? | Same vial | Semi-quantitative |
+| ESI-MS | Is the intact mass near 22,125 Da? | Same vial | Adducts can obscure the true mass |
+| Peptide mapping | Does the sequence match the reference? | Same vial | Requires a reference digest |
+
+A sensible order is visual inspection, then RP-HPLC, then mass spectrometry, then peptide mapping if the earlier results are ambiguous. Visual inspection is not a formality: a collapsed cake, discoloration or particulate matter is reason enough to quarantine the vial before any instrument time is spent.
+
+If the laboratory does not have access to intact-mass spectrometry, request the raw deconvoluted spectrum rather than a screenshot of a peak label. A spectrum can be examined for adducts, charge-state anomalies and low-mass truncations; a peak label cannot. Third-party testing is a reasonable alternative for a first lot, provided the sample identity and chain of custody are documented.
+
+## Storage and Custody After Receipt
+
+The label condition for this pack is 2–8°C, desiccated and protected from light. Lyophilized somatropin is hygroscopic, and a vial that is repeatedly moved between a cold room and a warm bench will collect condensation on the outside and moisture on the inside. Let the sealed vial equilibrate to room temperature before opening it, and wipe the exterior dry before it enters a clean workspace.
+
+Custody records should be proportional to the size of the kit. For a 10-vial pack, a single-page log is enough: lot, vial number, date received, storage location, date opened, remaining content and disposal date. The log travels with the kit if it moves between laboratories.
+
+Three habits prevent most avoidable losses: keep the original carton, because it is part of the light protection; use a secondary container with desiccant for opened vials; and do not invent a shelf life. The retest date is lot-specific and belongs in the COA and the inventory record. Appearance is not a stability test.
+
+Quarantine and release labels should not obscure the original label. If a status label covers the lot number, the vial has traded one traceability problem for another.
+
+## Where Identity Mistakes Usually Happen
+
+Most identity failures in a receiving laboratory are not analytical failures. They are classification failures.
+
+| Confusion | What goes wrong | Control |
+|---|---|---|
+| 10 mg vs 10 IU | A 10 IU vial contains roughly 3.3 mg, not 10 mg | Reconcile units at requisition and receiving |
+| HGH vs GH secretagogue | CJC-1295, GHRP-2, GHRP-6 and ipamorelin are different molecules with different mechanisms | Check CAS, sequence and class before ordering |
+| HGH vs HCG | Both are lyophilized proteins in small vials | Verify the label and COA, not the vial appearance |
+| 10 mg COA vs 15/30/40 mg COA | The certificate describes a different lot or fill | Match lot and pack size on every page |
+| Blinded relabel | The code key is lost or the original label is destroyed | Keep the key separate and preserve the original label |
+
+The HGH-versus-secretagogue confusion is the most consequential because the products are often discussed in the same research conversation. HGH is the 191-residue protein that binds the GHR directly. CJC-1295, GHRP-2, GHRP-6, ipamorelin and sermorelin act upstream at the GHRH or ghrelin receptor and do not contain somatropin. A direct-GHR study cannot substitute a secretagogue, and an endogenous-release study cannot substitute HGH. The CAS number, molecular weight and sequence are the fastest way to keep the categories separate.
+
+## How the 10 mg Format Fits Early-Phase Work
+
+The 10 mg kit is best understood as a qualification pack. It suits identity testing, method development, pilot experiments and the retention of a reference sample. It is also the least painful pack to write off if a method fails early, which is a real advantage in a first analytical campaign.
+
+It is not the right unit for every study. A study that will consume more than 100 mg, or that needs to span several months without a lot change, should look at the 15 mg, 30 mg or 40 mg formats and plan the lot strategy before ordering. The pack-size decision is a study-design decision, not a shopping decision: the smallest pack minimizes commitment, but it also multiplies the number of lots if the same total mass is purchased as multiple kits.
+
+The practical rule is to buy the smallest pack that covers the planned campaign from a single lot. If that is 100 mg, the 10 mg kit is correct. If it is 300 mg, three 10 mg kits may create three lot transitions that one 30 mg kit would avoid.
+
+## The Author's Take
+
+**Position.** The 10 mg kit is the pack I would use to establish an identity baseline, not the pack I would use to carry a long study. It is small enough to characterize completely.
+
+**Reasoning.** Identity is a chain: label, lot, COA, instrument result. The 10 mg pack keeps that chain short. One vial can be used for a full panel, one retained, and the remaining eight stay sealed under a single lot number. The failure mode at this size is rarely insufficient material; it is a receiving record that cannot connect the vial to the certificate. A 100 mg kit with a clean paper trail is more useful than a 400 mg kit with an ambiguous one.
+
+**Disclosure.** I write for HKPEPTIDE WORLDWIDE's research content team. This page is product documentation, not an independent laboratory evaluation. I have not tested this specific lot, and nothing here should be read as an analytical result for any particular vial. The methods described are starting points that a receiving laboratory must qualify for its own equipment and matrices.
 
 ## Frequently Asked Questions
 
-**Q: What distinguishes HGH from GH secretagogue peptides?**
+**Q: Is a 10 mg vial the same as a 10 IU vial?**
 
-HGH is the full 191-aa protein that directly activates the GH receptor. CJC-1295, Ipamorelin, and GHRPs stimulate the pituitary to release endogenous GH — variable, pulsatile, and dependent on pituitary function. HGH provides precise, reproducible dosing independent of endogenous GH secretion. Choice depends on research objective: direct GH effects vs endogenous GH axis regulation.
+No. The common labelling convention equates 1 mg of somatropin with approximately 3 IU, so a 10 IU vial corresponds to roughly 3.3 mg. The two units are not interchangeable, and a requisition that mixes them should be corrected before ordering.
 
-**Q: What analytical methods verify HGH quality?**
+**Q: Does the kit contain 100 mg of protein?**
 
-HPLC purity (>99%), SDS-PAGE for molecular weight confirmation (~22,125 Da), ESI-MS for intact mass verification, and RP-HPLC for related proteins/aggregates. SDS-PAGE under reducing conditions confirms the 22 kDa monomer band. Endotoxin testing (LAL, ≤0.5 EU/mg) included in every COA.
+The kit contains ten vials with a nominal fill of 10 mg each, for 100 mg of nominal somatropin content. The actual protein content depends on the fill and on the lot's peptide content, which the COA reports separately. Gross powder weight is not protein weight.
 
-**Q: How does HGH storage differ from smaller peptides?**
+**Q: How do I verify that a vial matches its COA?**
 
-HGH is a full protein and is more sensitive to agitation and thermal stress than short peptides. Do NOT vortex — gently swirl to reconstitute. Use sterile bacteriostatic water or 0.9% saline. Lyophilized powder: 2-8°C, 24-month stability. HGH is also light-sensitive — store vials in original light-protective packaging.
+Match four identifiers: product name, pack size, lot number and CAS number. Then check that the COA reports measured results, not just specifications, and that the methods are named. If any identifier differs, quarantine the vial and request a corrected document.
 
-**Q: What are the key differences between HGH and IGF-1 for research?**
+**Q: What is the difference between the document ID and the lot number?**
 
-HGH activates the full GHR signaling cascade including both IGF-1-dependent and direct GH effects (lipolysis, insulin counter-regulation). IGF-1 bypasses GHR and directly activates IGF-1R. Research choice depends on whether the objective is to study the complete GH response (use HGH) or isolate IGF-1-specific signaling (use IGF-1).
+The document ID identifies the controlled document version for this listing. The lot number identifies the manufactured batch. Only the lot number ties a specific vial to a specific COA and a specific set of analytical results.
 
-## Tiered Wholesale Pricing
+**Q: Is HPLC purity enough to confirm identity?**
 
-| Volume | Discount | For |
-|---|---|---|
-| 1 kit | List price | Evaluation; competitive analysis |
-| 5+ kits | 10% off | Initial portfolio expansion |
-| 20+ kits | 20% off | Mid-size distributors |
-| 50+ kits | 30% off | Regional distributors |
+No. HPLC purity answers how much of the material elutes as a main peak under one set of conditions. Identity requires an orthogonal method, such as intact mass spectrometry or peptide mapping, that reads a different property of the molecule.
 
-*Contact our research team for custom pricing on 100+ kit wholesale orders. Mixed-molecule orders qualify for combined volume tiers.*
+**Q: How should I store the kit after receipt?**
+
+Store it at 2–8°C, desiccated and protected from light, in the original carton or an equivalent light-protective container. Let sealed vials equilibrate to room temperature before opening, and record the storage location and the date the kit was opened.
+
+**Q: What should I do if the label and COA disagree?**
+
+Quarantine the kit, photograph the label and the certificate, and contact the supplier for a corrected document. Do not relabel the vial, do not substitute a certificate from another pack size, and do not release the kit until the discrepancy is resolved.
+
+## References & Sources
+
+1. Ranke MB, Wit JM. Growth hormone — past, present and future. *Nature Reviews Endocrinology*. 2018;14(5):285–300. [PubMed](https://pubmed.ncbi.nlm.nih.gov/29546874/)
+2. Brooks AJ, Dai W, O'Mara ML, et al. Mechanism of activation of protein kinase JAK2 by the growth hormone receptor. *Science*. 2014;344(6185):1249783. [PubMed](https://pubmed.ncbi.nlm.nih.gov/24833397/)
+3. Waters MJ. The growth hormone receptor. *Growth Hormone & IGF Research*. 2016;28:6–10. [PubMed](https://pubmed.ncbi.nlm.nih.gov/26059750/)
+4. Salnikova MS, Middaugh CR, Rytting JH. Stability of lyophilized human growth hormone. *International Journal of Pharmaceutics*. 2008;358(1–2):108–113. [PubMed](https://pubmed.ncbi.nlm.nih.gov/18394830/)
+5. Chandrasekhar S, Topp EM. Thiol-disulfide exchange in peptides derived from human growth hormone during lyophilization and storage in the solid state. *Journal of Pharmaceutical Sciences*. 2015;104(4):1291–1302. [PubMed](https://pubmed.ncbi.nlm.nih.gov/25631887/)
+6. International Council for Harmonisation. *Q6B: Specifications — Test Procedures and Acceptance Criteria for Biotechnological/Biological Products*. 1999. [ICH guideline](https://database.ich.org/sites/default/files/Q6B%20Guideline.pdf)
 
 ## Related Research & Resources
 
-| Resource | Description |
+| Resource | Why it is relevant |
 |---|---|
-| **[Healing Regenerative Peptides Hub](/pillars/healing-regenerative-peptides-hub/)** | Complete research overview & methodology hub |
-| **[Aod9604 5 Mg Fragmented Hgh Research Pep](/products/aod9604-5-mg-fragmented-hgh-research-peptide-usa/)** | Related research peptide product |
-| **[Hgh 10 Mg Recombinant Hormone Research U](/products/hgh-10-mg-recombinant-hormone-research-usa/)** | Related research peptide product |
-| **[Why Muscle Growth Peptide Research Is Expanding](/blog/why-muscle-growth-peptide-research-is-expanding/)** | Latest research insights & methodology |
+| **[HGH 15 mg — Analytical Characterisation](/products/hgh-15-mg-recombinant-growth-hormone-research-usa/)** | The next pack size up, with a method-development focus |
+| **[HGH 30 mg — Pack-Size Logistics](/products/hgh-30-mg-recombinant-hormone-research-usa/)** | Documentation and receiving workflow for a larger kit |
+| **[HGH 40 mg — Inventory Planning](/products/hgh-40-mg-recombinant-growth-hormone-research-usa/)** | Batch reconciliation and multi-lot planning |
+| **[AOD9604 5 mg Fragment](/products/aod9604-5-mg-fragmented-hgh-research-peptide-usa/)** | A different HGH-axis research peptide, useful for category separation |
+| **[CJC-1295 Without DAC 5 mg](/products/cjc-1295-without-dac-5-mg-research-peptide-usa/)** | A GHRH-receptor research peptide often confused with HGH |
+| **[IGF-1 1 mg](/products/igf-1-1-mg-research-peptide-usa/)** | A downstream axis research peptide with a distinct identity profile |
 
-[View Complete Research Guide »](/blog/research-peptides-guide/)
+For the underlying quality framework, see the [Peptide Quality Verification Hub](/pillars/peptide-quality-verification-hub/), the [COA-Tested Peptides guide](/blog/coa-tested-peptides/) and the [HGH research overview](/blog/hgh-peptides-online/). The laboratory's own receiving procedure takes precedence.
 
 ## Compliance Statement
 
@@ -151,12 +231,3 @@ HGH activates the full GHR signaling cascade including both IGF-1-dependent and 
 
 ---
 *© 2026 HKPEPTIDE WORLDWIDE. All rights reserved. Document ID: HKPW-hgh-10-mg-recombinant-hormone-research-u-v1.0*
-
-## Pack-size planning note
-
-This listing is the **HGH 10 mg** pack: **10 mg × 10 vials**, SKU `HKPW-HGH-10-MG-×-10-vials`. The pack contains 10 labelled vials; at the stated fill, the total nominal content is approximately **100 mg**. Treat the pack as one inventory unit, then track each vial separately after receipt.
-
-Pack size changes the receiving and documentation workload more than the identity of the material. Record the SKU, dosage, receipt date and any visible damage before placing the vials into storage. Do not split the pack without updating the inventory record, and do not substitute a certificate from a neighbouring product for the certificate that belongs to this SKU.
-
-If the pack label or certificate does not match this listing, stop and request the correct document before use. This note is a logistics aid; it does not change the specifications in the table above.
-

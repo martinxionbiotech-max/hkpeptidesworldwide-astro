@@ -452,7 +452,7 @@ First, verify your reconstitution and handling procedures — improper storage, 
 | AOD-9604 | 5mg, 10mg | [/products/aod9604-5-mg-fragmented-hgh-research-peptide-usa.md](../products/aod9604-5-mg-fragmented-hgh-research-peptide-usa.md) |
 | AICAR | 5mg, 50mg | [/products/aicar-5-mg-research-compound-usa.md](../products/aicar-5-mg-research-compound-usa.md) |
 | MOTS-c | 10mg, 20mg, 30mg, 40mg | [/products/mots-c-10-mg-mitochondrial-peptide-supply-usa.md](../products/mots-c-10-mg-mitochondrial-peptide-supply-usa.md) |
-| NAD+ | 100mg, 500mg, 1000mg | [/products/nad-plus-100mg-500mg-1000mg-research-grade-usa.md](../products/nad-plus-100mg-500mg-1000mg-research-grade-usa.md) |
+| NAD+ | 100mg, 500mg, 1000mg | [/products/nad-plus-research-grade-nicotinamide-adenine-dinucleotide-usa/](../products/nad-plus-research-grade-nicotinamide-adenine-dinucleotide-usa/) |
 
 ### Product Categories — Healing/Regenerative
 

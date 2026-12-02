@@ -586,7 +586,7 @@ Optimal storage depends on format. Lyophilized (freeze-dried) peptides: Store at
 | TB-500 | ≥99% HPLC, CAS 77591-33-4 | [/products/tb-500-5-mg-thymosin-beta-research-peptide-usa.md](../products/tb-500-5-mg-thymosin-beta-research-peptide-usa.md) |
 | GHK-Cu | ≥98% HPLC, CAS 49557-75-7 | [/products/ghk-cu-100-mg-copper-peptide-research-compound-usa.md](../products/ghk-cu-100-mg-copper-peptide-research-compound-usa.md) |
 | MOTS-c | ≥98% HPLC | [/products/mots-c-10-mg-mitochondrial-peptide-supply-usa.md](../products/mots-c-10-mg-mitochondrial-peptide-supply-usa.md) |
-| NAD+ | ≥98% HPLC | [/products/nad-plus-100mg-500mg-1000mg-research-grade-usa.md](../products/nad-plus-100mg-500mg-1000mg-research-grade-usa.md) |
+| NAD+ | ≥98% HPLC | [/products/nad-plus-research-grade-nicotinamide-adenine-dinucleotide-usa/](../products/nad-plus-research-grade-nicotinamide-adenine-dinucleotide-usa/) |
 | SS-31 | ≥98% HPLC | [/products/buy-ss-31-5-mg-research-peptide-usa.md](../products/buy-ss-31-5-mg-research-peptide-usa.md) |
 | IGF-1 | ≥98% HPLC | [/products/igf-1-1-mg-research-peptide-usa.md](../products/igf-1-1-mg-research-peptide-usa.md) |
 | HGH (recombinant) | ≥98% HPLC | [/products/hgh-10-mg-recombinant-hormone-research-usa.md](../products/hgh-10-mg-recombinant-hormone-research-usa.md) |
