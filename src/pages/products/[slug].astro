@@ -28,8 +28,8 @@ const baseProduct = (jsonLd && jsonLd.product) || {};
 // the schema carries the public range so Product rich-result validation has a
 // concrete price, a low/high range and a price specification.
 const baseOffer = (baseProduct.offers && typeof baseProduct.offers === 'object') ? baseProduct.offers : {};
-const PRICE_LOW = 25;
-const PRICE_HIGH = 180;
+const PRICE_LOW = 15;
+const PRICE_HIGH = 189;
 const offersSchema = {
   '@type': 'AggregateOffer',
   url: pageUrl,
@@ -157,7 +157,7 @@ const faqSchema = faqItems.length > 0
         )}
 
         <p class="mt-3 text-sm font-medium text-gray-600">
-          Catalog price range: USD 25–180. Final pack price is confirmed at quotation.
+          Catalog price range: USD 15–189. Final pack price is confirmed at quotation.
         </p>
 
         {description && (
